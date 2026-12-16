@@ -1,6 +1,18 @@
 # Bangladesh Financial Inclusion Dashboard (Power BI)
 
-A Power BI report that asks one product question: **in a country where most adults own a phone, why do fewer than half have an account, and who is being left out?** It compares Bangladesh with India, Pakistan, Nepal, Sri Lanka and regional benchmarks across five World Bank Global Findex surveys (2011 to 2024).
+**82% of adults in Bangladesh own a mobile phone, but only 43% have an account.** This Power BI report digs into that gap with World Bank Global Findex data: who has an account, who is left out, how people pay, save and borrow, and how Bangladesh compares with India, Pakistan, Nepal, Sri Lanka and regional benchmarks across five surveys from 2011 to 2024.
+
+It's built the way a product team would use it: each page answers one question, and the last page turns the numbers into product decisions for reaching adults without an account.
+
+**At a glance**
+
+| | |
+|---|---|
+| **Tools** | Power BI Desktop, Power Query, DAX, Python |
+| **Data** | World Bank Global Findex 2025 (CC BY 4.0), 953 data points, 8 economies, 5 survey waves |
+| **Model** | Star schema: 1 fact table, 3 dimensions |
+| **Measures** | 32 DAX measures: inclusion gaps, change between survey waves, gap to South Asia, rank, dynamic titles |
+| **Pages** | Overview, mobile money and payments, who is left out, savings and credit, product takeaways |
 
 ![Account ownership, Bangladesh vs benchmarks](screenshots/preview-account-trend.png)
 
