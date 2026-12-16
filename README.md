@@ -26,7 +26,7 @@ It's built the way a product team would use it: each page answers one question, 
 
 ![Who is left out page](screenshots/powerbi-who-is-left-out.png)
 
-*Who is left out: 33.3% of women and 53.5% of men have an account, a 20.2-point gender gap, with a 12.6-point gap between richer and poorer adults. Only Pakistan has a wider gender gap in South Asia.*
+*Who is left out: 33.3% of women and 53.5% of men have an account, a 20.2-point gender gap, with a 12.6-point gap between richer and poorer adults. Of the five South Asian countries in the report, only Pakistan has a wider gender gap.*
 
 ![Savings and credit page](screenshots/powerbi-savings-credit.png)
 
