@@ -92,6 +92,8 @@ findex-bangladesh.pbix      the report
 screenshots/                page images
 ```
 
+To open the report, download `findex-bangladesh.pbix` and open it in Power BI Desktop. The data is saved inside the file, so it opens without the CSVs. To refresh it, point the four sources at your copy of `data/model/` in **Transform data > Data source settings**.
+
 To refresh the data: `python scripts/fetch_findex.py data/findex_long.csv`, then `python scripts/make_star.py data/findex_long.csv data/model`
 
 ## Tech stack
