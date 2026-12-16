@@ -1,0 +1,188 @@
+// ============================================================
+// Bangladesh Financial Inclusion Dashboard - DAX measures
+// Source data: World Bank Global Findex (CC BY 4.0)
+// FactFindex[Value] holds percentages as 0-100 numbers.
+// Share measures return fractions (0-1): format them as Percentage, 1 decimal.
+// Gap and change measures return percentage points: use the custom
+// format string  +0.0" pts";-0.0" pts";0.0" pts"
+// Put all measures in a table called _Measures.
+// ============================================================
+
+
+// ---------- 1. Core helper ----------
+
+// Value for whatever indicator, country and year are in filter context.
+// Returns blank when more than one indicator is in context, so it never
+// averages two different questions together.
+Value % =
+IF (
+    HASONEVALUE ( DimIndicator[IndicatorID] ),
+    DIVIDE ( AVERAGE ( FactFindex[Value] ), 100 )
+)
+
+
+// ---------- 2. Headline shares (all adults, age 15+) ----------
+// Each one pins a single indicator and ignores other indicator slicers.
+
+Account % =
+CALCULATE ( DIVIDE ( AVERAGE ( FactFindex[Value] ), 100 ),
+    REMOVEFILTERS ( DimIndicator ), DimIndicator[IndicatorID] = "account.t.d" )
+
+Bank Account % =
+CALCULATE ( DIVIDE ( AVERAGE ( FactFindex[Value] ), 100 ),
+    REMOVEFILTERS ( DimIndicator ), DimIndicator[IndicatorID] = "fiaccount.t.d" )
+
+Mobile Money % =
+CALCULATE ( DIVIDE ( AVERAGE ( FactFindex[Value] ), 100 ),
+    REMOVEFILTERS ( DimIndicator ), DimIndicator[IndicatorID] = "mobileaccount.t.d" )
+
+Digital Payment % =
+CALCULATE ( DIVIDE ( AVERAGE ( FactFindex[Value] ), 100 ),
+    REMOVEFILTERS ( DimIndicator ), DimIndicator[IndicatorID] = "g20.any" )
+
+Merchant Payment % =
+CALCULATE ( DIVIDE ( AVERAGE ( FactFindex[Value] ), 100 ),
+    REMOVEFILTERS ( DimIndicator ), DimIndicator[IndicatorID] = "merchant.pay" )
+
+Owns Phone % =
+CALCULATE ( DIVIDE ( AVERAGE ( FactFindex[Value] ), 100 ),
+    REMOVEFILTERS ( DimIndicator ), DimIndicator[IndicatorID] = "con1" )
+
+Borrowed % =
+CALCULATE ( DIVIDE ( AVERAGE ( FactFindex[Value] ), 100 ),
+    REMOVEFILTERS ( DimIndicator ), DimIndicator[IndicatorID] = "borrow.any.t.d" )
+
+Saved % =
+CALCULATE ( DIVIDE ( AVERAGE ( FactFindex[Value] ), 100 ),
+    REMOVEFILTERS ( DimIndicator ), DimIndicator[IndicatorID] = "save.any.t.d" )
+
+Mobile Loan % =
+CALCULATE ( DIVIDE ( AVERAGE ( FactFindex[Value] ), 100 ),
+    REMOVEFILTERS ( DimIndicator ), DimIndicator[IndicatorID] = "fin21" )
+
+Unbanked % =
+IF ( NOT ISBLANK ( [Account %] ), 1 - [Account %] )
+
+
+// ---------- 3. Inclusion gaps (percentage points) ----------
+
+Account % Women =
+CALCULATE ( DIVIDE ( AVERAGE ( FactFindex[Value] ), 100 ),
+    REMOVEFILTERS ( DimIndicator ), DimIndicator[IndicatorID] = "account.t.d.1" )
+
+Account % Men =
+CALCULATE ( DIVIDE ( AVERAGE ( FactFindex[Value] ), 100 ),
+    REMOVEFILTERS ( DimIndicator ), DimIndicator[IndicatorID] = "account.t.d.2" )
+
+Gender Gap Account (pts) =
+IF (
+    NOT ISBLANK ( [Account % Women] ) && NOT ISBLANK ( [Account % Men] ),
+    ( [Account % Men] - [Account % Women] ) * 100
+)
+
+Account % Poorest 40 =
+CALCULATE ( DIVIDE ( AVERAGE ( FactFindex[Value] ), 100 ),
+    REMOVEFILTERS ( DimIndicator ), DimIndicator[IndicatorID] = "account.t.d.7" )
+
+Account % Richest 60 =
+CALCULATE ( DIVIDE ( AVERAGE ( FactFindex[Value] ), 100 ),
+    REMOVEFILTERS ( DimIndicator ), DimIndicator[IndicatorID] = "account.t.d.8" )
+
+Income Gap Account (pts) =
+IF (
+    NOT ISBLANK ( [Account % Poorest 40] ) && NOT ISBLANK ( [Account % Richest 60] ),
+    ( [Account % Richest 60] - [Account % Poorest 40] ) * 100
+)
+
+Gender Gap Digital Payment (pts) =
+VAR w = CALCULATE ( AVERAGE ( FactFindex[Value] ),
+            REMOVEFILTERS ( DimIndicator ), DimIndicator[IndicatorID] = "g20.any.1" )
+VAR m = CALCULATE ( AVERAGE ( FactFindex[Value] ),
+            REMOVEFILTERS ( DimIndicator ), DimIndicator[IndicatorID] = "g20.any.2" )
+RETURN IF ( NOT ISBLANK ( w ) && NOT ISBLANK ( m ), m - w )
+
+// Adults who own a phone but have no account: the size of the
+// opportunity a mobile-first product could reach. 2024 survey only.
+Phone To Account Gap (pts) =
+IF (
+    NOT ISBLANK ( [Owns Phone %] ) && NOT ISBLANK ( [Account %] ),
+    ( [Owns Phone %] - [Account %] ) * 100
+)
+
+
+// ---------- 4. Change over time ----------
+// Findex surveys are not annual (2011, 2014, 2017, 2021, 2024),
+// so "previous" means the previous survey wave, not the previous year.
+
+Previous Wave Year =
+VAR y = MAX ( DimYear[Year] )
+RETURN CALCULATE ( MAX ( DimYear[Year] ), REMOVEFILTERS ( DimYear ), DimYear[Year] < y )
+
+Account % Previous Wave =
+VAR p = [Previous Wave Year]
+RETURN IF ( NOT ISBLANK ( p ),
+    CALCULATE ( [Account %], REMOVEFILTERS ( DimYear ), DimYear[Year] = p ) )
+
+Account Change (pts) =
+IF (
+    NOT ISBLANK ( [Account %] ) && NOT ISBLANK ( [Account % Previous Wave] ),
+    ( [Account %] - [Account % Previous Wave] ) * 100
+)
+
+Mobile Money % Previous Wave =
+VAR p = [Previous Wave Year]
+RETURN IF ( NOT ISBLANK ( p ),
+    CALCULATE ( [Mobile Money %], REMOVEFILTERS ( DimYear ), DimYear[Year] = p ) )
+
+Mobile Money Change (pts) =
+IF (
+    NOT ISBLANK ( [Mobile Money %] ) && NOT ISBLANK ( [Mobile Money % Previous Wave] ),
+    ( [Mobile Money %] - [Mobile Money % Previous Wave] ) * 100
+)
+
+
+// ---------- 5. Benchmarks ----------
+
+Account % South Asia =
+CALCULATE ( [Account %], REMOVEFILTERS ( DimCountry ), DimCountry[CountryCode] = "SAS" )
+
+Gap To South Asia (pts) =
+IF (
+    NOT ISBLANK ( [Account %] ) && NOT ISBLANK ( [Account % South Asia] ),
+    ( [Account %] - [Account % South Asia] ) * 100
+)
+
+// Rank among the five countries (benchmarks excluded). 1 = highest.
+Account Rank In South Asia =
+IF (
+    HASONEVALUE ( DimCountry[CountryCode] )
+        && SELECTEDVALUE ( DimCountry[GeoType] ) = "Country"
+        && NOT ISBLANK ( [Account %] ),
+    RANKX (
+        FILTER ( ALL ( DimCountry ), DimCountry[GeoType] = "Country" ),
+        [Account %], , DESC, DENSE
+    )
+)
+
+
+// ---------- 6. Labels and formatting helpers ----------
+
+Selected Country =
+SELECTEDVALUE ( DimCountry[CountryName], "Several countries" )
+
+Selected Year =
+SELECTEDVALUE ( DimYear[Year], MAX ( DimYear[Year] ) )
+
+Overview Title =
+[Selected Country] & ": " & FORMAT ( [Account %], "0%" )
+    & " of adults had an account in " & [Selected Year]
+
+Change Label =
+VAR c = [Account Change (pts)]
+RETURN IF ( ISBLANK ( c ), "No earlier survey",
+    FORMAT ( c, "+0.0;-0.0;0.0" ) & " pts since " & [Previous Wave Year] )
+
+// Use in conditional formatting (Format > Bars > fx > Field value)
+// to colour Bangladesh's bar and grey out the rest.
+Bar Colour =
+IF ( SELECTEDVALUE ( DimCountry[IsBangladesh] ) = "Yes", "#257DE0", "#B4B4B4" )

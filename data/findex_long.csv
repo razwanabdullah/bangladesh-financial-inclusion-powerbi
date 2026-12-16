@@ -1,0 +1,954 @@
+country_code,country_name,year,indicator_id,indicator_name,value
+BGD,Bangladesh,2024,account.t.d,Account (% age 15+),43.2839733431322
+BGD,Bangladesh,2021,account.t.d,Account (% age 15+),52.8060649194004
+BGD,Bangladesh,2017,account.t.d,Account (% age 15+),50.0469129996798
+BGD,Bangladesh,2014,account.t.d,Account (% age 15+),30.9908189209299
+BGD,Bangladesh,2011,account.t.d,Account (% age 15+),31.7436490922018
+IND,India,2024,account.t.d,Account (% age 15+),89.0248224502547
+IND,India,2021,account.t.d,Account (% age 15+),77.5291370626274
+IND,India,2017,account.t.d,Account (% age 15+),79.8753284971461
+IND,India,2014,account.t.d,Account (% age 15+),53.1415500480136
+IND,India,2011,account.t.d,Account (% age 15+),35.2318385316409
+LKA,Sri Lanka,2024,account.t.d,Account (% age 15+),81.6921293527248
+LKA,Sri Lanka,2021,account.t.d,Account (% age 15+),89.2707132323262
+LKA,Sri Lanka,2017,account.t.d,Account (% age 15+),73.6464607816492
+LKA,Sri Lanka,2014,account.t.d,Account (% age 15+),82.6913822678001
+LKA,Sri Lanka,2011,account.t.d,Account (% age 15+),68.5261646815342
+LMC,Lower middle income,2024,account.t.d,Account (% age 15+),70.3871703678925
+LMC,Lower middle income,2021,account.t.d,Account (% age 15+),62.1104484250905
+LMC,Lower middle income,2017,account.t.d,Account (% age 15+),60.0091124284828
+LMC,Lower middle income,2014,account.t.d,Account (% age 15+),43.6380018534943
+LMC,Lower middle income,2011,account.t.d,Account (% age 15+),30.4539943360612
+NPL,Nepal,2024,account.t.d,Account (% age 15+),59.9911157064883
+NPL,Nepal,2021,account.t.d,Account (% age 15+),54.0026922540655
+NPL,Nepal,2017,account.t.d,Account (% age 15+),45.3855766488135
+NPL,Nepal,2014,account.t.d,Account (% age 15+),33.8013508598438
+NPL,Nepal,2011,account.t.d,Account (% age 15+),25.3085584745673
+PAK,Pakistan,2024,account.t.d,Account (% age 15+),27.2960071761925
+PAK,Pakistan,2021,account.t.d,Account (% age 15+),20.9806311316514
+PAK,Pakistan,2017,account.t.d,Account (% age 15+),21.2932449054097
+PAK,Pakistan,2014,account.t.d,Account (% age 15+),13.0361910901935
+PAK,Pakistan,2011,account.t.d,Account (% age 15+),10.3062965935922
+SAS,South Asia,2024,account.t.d,Account (% age 15+),77.5683155337322
+SAS,South Asia,2021,account.t.d,Account (% age 15+),67.9950355966217
+SAS,South Asia,2017,account.t.d,Account (% age 15+),69.413728335049
+SAS,South Asia,2014,account.t.d,Account (% age 15+),46.3215250367167
+SAS,South Asia,2011,account.t.d,Account (% age 15+),32.2031915387588
+WLD,World,2024,account.t.d,Account (% age 15+),78.7424041479406
+WLD,World,2021,account.t.d,Account (% age 15+),73.8299210455306
+WLD,World,2017,account.t.d,Account (% age 15+),69.3221452759169
+WLD,World,2014,account.t.d,Account (% age 15+),61.6740154472993
+WLD,World,2011,account.t.d,Account (% age 15+),50.6106440304562
+BGD,Bangladesh,2024,fiaccount.t.d,Bank or similar financial institution account (% age 15+),32.947893699904
+BGD,Bangladesh,2021,fiaccount.t.d,Bank or similar financial institution account (% age 15+),37.6861865364982
+BGD,Bangladesh,2017,fiaccount.t.d,Bank or similar financial institution account (% age 15+),40.9726485260264
+BGD,Bangladesh,2014,fiaccount.t.d,Bank or similar financial institution account (% age 15+),29.1421028869467
+BGD,Bangladesh,2011,fiaccount.t.d,Bank or similar financial institution account (% age 15+),31.7436490922018
+IND,India,2024,fiaccount.t.d,Bank or similar financial institution account (% age 15+),88.6553603205458
+IND,India,2021,fiaccount.t.d,Bank or similar financial institution account (% age 15+),77.3020510656412
+IND,India,2017,fiaccount.t.d,Bank or similar financial institution account (% age 15+),79.8401862045321
+IND,India,2014,fiaccount.t.d,Bank or similar financial institution account (% age 15+),52.7538086643632
+IND,India,2011,fiaccount.t.d,Bank or similar financial institution account (% age 15+),35.2318385316409
+LKA,Sri Lanka,2024,fiaccount.t.d,Bank or similar financial institution account (% age 15+),81.2270145589498
+LKA,Sri Lanka,2021,fiaccount.t.d,Bank or similar financial institution account (% age 15+),88.9256158401546
+LKA,Sri Lanka,2017,fiaccount.t.d,Bank or similar financial institution account (% age 15+),73.5915247706446
+LKA,Sri Lanka,2014,fiaccount.t.d,Bank or similar financial institution account (% age 15+),82.6913822678001
+LKA,Sri Lanka,2011,fiaccount.t.d,Bank or similar financial institution account (% age 15+),68.5261646815342
+LMC,Lower middle income,2024,fiaccount.t.d,Bank or similar financial institution account (% age 15+),64.9734163605388
+LMC,Lower middle income,2021,fiaccount.t.d,Bank or similar financial institution account (% age 15+),58.4613976974617
+LMC,Lower middle income,2017,fiaccount.t.d,Bank or similar financial institution account (% age 15+),57.7553344339774
+LMC,Lower middle income,2014,fiaccount.t.d,Bank or similar financial institution account (% age 15+),42.1044096452084
+LMC,Lower middle income,2011,fiaccount.t.d,Bank or similar financial institution account (% age 15+),30.4539943360612
+NPL,Nepal,2024,fiaccount.t.d,Bank or similar financial institution account (% age 15+),57.5256880551031
+NPL,Nepal,2021,fiaccount.t.d,Bank or similar financial institution account (% age 15+),52.8020711732774
+NPL,Nepal,2017,fiaccount.t.d,Bank or similar financial institution account (% age 15+),45.3855766488135
+NPL,Nepal,2014,fiaccount.t.d,Bank or similar financial institution account (% age 15+),33.8013508598438
+NPL,Nepal,2011,fiaccount.t.d,Bank or similar financial institution account (% age 15+),25.3085584745673
+PAK,Pakistan,2024,fiaccount.t.d,Bank or similar financial institution account (% age 15+),18.2812619629943
+PAK,Pakistan,2021,fiaccount.t.d,Bank or similar financial institution account (% age 15+),16.2881985536622
+PAK,Pakistan,2017,fiaccount.t.d,Bank or similar financial institution account (% age 15+),18.0493842373431
+PAK,Pakistan,2014,fiaccount.t.d,Bank or similar financial institution account (% age 15+),8.70613842406289
+PAK,Pakistan,2011,fiaccount.t.d,Bank or similar financial institution account (% age 15+),10.3062965935922
+SAS,South Asia,2024,fiaccount.t.d,Bank or similar financial institution account (% age 15+),75.3220761171927
+SAS,South Asia,2021,fiaccount.t.d,Bank or similar financial institution account (% age 15+),65.9821581274724
+SAS,South Asia,2017,fiaccount.t.d,Bank or similar financial institution account (% age 15+),68.2321657423929
+SAS,South Asia,2014,fiaccount.t.d,Bank or similar financial institution account (% age 15+),45.3950413559166
+SAS,South Asia,2011,fiaccount.t.d,Bank or similar financial institution account (% age 15+),32.2031915387588
+WLD,World,2024,fiaccount.t.d,Bank or similar financial institution account (% age 15+),75.3073501906418
+WLD,World,2021,fiaccount.t.d,Bank or similar financial institution account (% age 15+),71.472404163319
+WLD,World,2017,fiaccount.t.d,Bank or similar financial institution account (% age 15+),67.8891797098155
+WLD,World,2014,fiaccount.t.d,Bank or similar financial institution account (% age 15+),60.8543826068729
+WLD,World,2011,fiaccount.t.d,Bank or similar financial institution account (% age 15+),50.6106440304562
+BGD,Bangladesh,2024,mobileaccount.t.d,Mobile money account (% age 15+),20.768372550151
+BGD,Bangladesh,2021,mobileaccount.t.d,Mobile money account (% age 15+),29.0057917762865
+BGD,Bangladesh,2017,mobileaccount.t.d,Mobile money account (% age 15+),21.2459588612049
+BGD,Bangladesh,2014,mobileaccount.t.d,Mobile money account (% age 15+),2.6917143225706
+IND,India,2024,mobileaccount.t.d,Mobile money account (% age 15+),23.1007553610962
+IND,India,2021,mobileaccount.t.d,Mobile money account (% age 15+),10.4396875238449
+IND,India,2017,mobileaccount.t.d,Mobile money account (% age 15+),1.9945430844747
+IND,India,2014,mobileaccount.t.d,Mobile money account (% age 15+),2.35221005320678
+LKA,Sri Lanka,2024,mobileaccount.t.d,Mobile money account (% age 15+),2.99616477602989
+LKA,Sri Lanka,2021,mobileaccount.t.d,Mobile money account (% age 15+),3.12642182421884
+LKA,Sri Lanka,2017,mobileaccount.t.d,Mobile money account (% age 15+),2.42076009544319
+LKA,Sri Lanka,2014,mobileaccount.t.d,Mobile money account (% age 15+),0.076636847651658
+LMC,Lower middle income,2024,mobileaccount.t.d,Mobile money account (% age 15+),24.4393827085721
+LMC,Lower middle income,2021,mobileaccount.t.d,Mobile money account (% age 15+),13.7601047182879
+LMC,Lower middle income,2017,mobileaccount.t.d,Mobile money account (% age 15+),6.82916717921865
+LMC,Lower middle income,2014,mobileaccount.t.d,Mobile money account (% age 15+),3.70939642419714
+NPL,Nepal,2024,mobileaccount.t.d,Mobile money account (% age 15+),10.583436494561
+NPL,Nepal,2021,mobileaccount.t.d,Mobile money account (% age 15+),6.09190773863196
+NPL,Nepal,2014,mobileaccount.t.d,Mobile money account (% age 15+),0.336038590957526
+PAK,Pakistan,2024,mobileaccount.t.d,Mobile money account (% age 15+),18.3578643242878
+PAK,Pakistan,2021,mobileaccount.t.d,Mobile money account (% age 15+),8.53740631820492
+PAK,Pakistan,2017,mobileaccount.t.d,Mobile money account (% age 15+),6.88555794229276
+PAK,Pakistan,2014,mobileaccount.t.d,Mobile money account (% age 15+),5.79979936794747
+SAS,South Asia,2024,mobileaccount.t.d,Mobile money account (% age 15+),21.9287665352284
+SAS,South Asia,2021,mobileaccount.t.d,Mobile money account (% age 15+),11.5225283129157
+SAS,South Asia,2017,mobileaccount.t.d,Mobile money account (% age 15+),4.18442453340726
+SAS,South Asia,2014,mobileaccount.t.d,Mobile money account (% age 15+),2.66481175925911
+WLD,World,2024,mobileaccount.t.d,Mobile money account (% age 15+),15.9704052375962
+WLD,World,2021,mobileaccount.t.d,Mobile money account (% age 15+),10.4926592730197
+WLD,World,2017,mobileaccount.t.d,Mobile money account (% age 15+),4.45992939423897
+WLD,World,2014,mobileaccount.t.d,Mobile money account (% age 15+),2.07856950482086
+BGD,Bangladesh,2024,fin2.t.d,Owns a debit card (% age 15+),7.66821304095188
+BGD,Bangladesh,2021,fin2.t.d,Owns a debit card (% age 15+),4.86125856225663
+BGD,Bangladesh,2017,fin2.t.d,Owns a debit card (% age 15+),6.19842773903339
+BGD,Bangladesh,2014,fin2.t.d,Owns a debit card (% age 15+),5.16903536388964
+BGD,Bangladesh,2011,fin2.t.d,Owns a debit card (% age 15+),2.27545204944528
+IND,India,2024,fin2.t.d,Owns a debit card (% age 15+),37.5621428197572
+IND,India,2021,fin2.t.d,Owns a debit card (% age 15+),27.0680936166673
+IND,India,2017,fin2.t.d,Owns a debit card (% age 15+),32.7219769516508
+IND,India,2014,fin2.t.d,Owns a debit card (% age 15+),22.0680138032907
+IND,India,2011,fin2.t.d,Owns a debit card (% age 15+),8.39950245906727
+LKA,Sri Lanka,2024,fin2.t.d,Owns a debit card (% age 15+),42.195087190973
+LKA,Sri Lanka,2021,fin2.t.d,Owns a debit card (% age 15+),52.6125625405199
+LKA,Sri Lanka,2017,fin2.t.d,Owns a debit card (% age 15+),32.2557963991943
+LKA,Sri Lanka,2014,fin2.t.d,Owns a debit card (% age 15+),24.8597709653207
+LKA,Sri Lanka,2011,fin2.t.d,Owns a debit card (% age 15+),9.98931208439577
+LMC,Lower middle income,2024,fin2.t.d,Owns a debit card (% age 15+),35.1934953293709
+LMC,Lower middle income,2021,fin2.t.d,Owns a debit card (% age 15+),27.9493781533796
+LMC,Lower middle income,2017,fin2.t.d,Owns a debit card (% age 15+),28.1170050774524
+LMC,Lower middle income,2014,fin2.t.d,Owns a debit card (% age 15+),21.4911881209671
+LMC,Lower middle income,2011,fin2.t.d,Owns a debit card (% age 15+),11.4765921609012
+NPL,Nepal,2024,fin2.t.d,Owns a debit card (% age 15+),17.6465084513549
+NPL,Nepal,2021,fin2.t.d,Owns a debit card (% age 15+),13.8071987307749
+NPL,Nepal,2017,fin2.t.d,Owns a debit card (% age 15+),8.72884677145338
+NPL,Nepal,2014,fin2.t.d,Owns a debit card (% age 15+),6.715556088834
+NPL,Nepal,2011,fin2.t.d,Owns a debit card (% age 15+),3.74771331740017
+PAK,Pakistan,2024,fin2.t.d,Owns a debit card (% age 15+),10.5589774051284
+PAK,Pakistan,2021,fin2.t.d,Owns a debit card (% age 15+),7.74370015531287
+PAK,Pakistan,2017,fin2.t.d,Owns a debit card (% age 15+),8.30455999041722
+PAK,Pakistan,2014,fin2.t.d,Owns a debit card (% age 15+),2.94328168567689
+PAK,Pakistan,2011,fin2.t.d,Owns a debit card (% age 15+),2.87238474703834
+SAS,South Asia,2024,fin2.t.d,Owns a debit card (% age 15+),31.6665922633893
+SAS,South Asia,2021,fin2.t.d,Owns a debit card (% age 15+),22.7843988099059
+SAS,South Asia,2017,fin2.t.d,Owns a debit card (% age 15+),26.9661061988075
+SAS,South Asia,2014,fin2.t.d,Owns a debit card (% age 15+),18.0192073701084
+SAS,South Asia,2011,fin2.t.d,Owns a debit card (% age 15+),7.15852701196611
+BGD,Bangladesh,2024,inactive.t.d,Has an inactive account (% age 15+),3.43572027070602
+BGD,Bangladesh,2021,inactive.t.d,Has an inactive account (% age 15+),4.4045080164448
+BGD,Bangladesh,2017,inactive.t.d,Has an inactive account (% age 15+),8.1002026399129
+BGD,Bangladesh,2014,inactive.t.d,Has an inactive account (% age 15+),7.82864115306767
+IND,India,2024,inactive.t.d,Has an inactive account (% age 15+),14.3204732855566
+IND,India,2021,inactive.t.d,Has an inactive account (% age 15+),27.4397973727689
+IND,India,2017,inactive.t.d,Has an inactive account (% age 15+),30.6242229313178
+IND,India,2014,inactive.t.d,Has an inactive account (% age 15+),17.3946510293591
+LKA,Sri Lanka,2024,inactive.t.d,Has an inactive account (% age 15+),14.3501198822832
+LKA,Sri Lanka,2021,inactive.t.d,Has an inactive account (% age 15+),16.4766242448649
+LKA,Sri Lanka,2017,inactive.t.d,Has an inactive account (% age 15+),13.6675301627415
+LKA,Sri Lanka,2014,inactive.t.d,Has an inactive account (% age 15+),23.3280444503936
+LMC,Lower middle income,2024,inactive.t.d,Has an inactive account (% age 15+),8.4166047279874
+LMC,Lower middle income,2021,inactive.t.d,Has an inactive account (% age 15+),14.759122953862
+LMC,Lower middle income,2017,inactive.t.d,Has an inactive account (% age 15+),16.3477990177986
+LMC,Lower middle income,2014,inactive.t.d,Has an inactive account (% age 15+),9.84494555079993
+NPL,Nepal,2024,inactive.t.d,Has an inactive account (% age 15+),10.626144007779
+NPL,Nepal,2021,inactive.t.d,Has an inactive account (% age 15+),14.0584695636552
+NPL,Nepal,2017,inactive.t.d,Has an inactive account (% age 15+),11.2354770773901
+NPL,Nepal,2014,inactive.t.d,Has an inactive account (% age 15+),5.73461905499971
+PAK,Pakistan,2024,inactive.t.d,Has an inactive account (% age 15+),0.700583392612421
+PAK,Pakistan,2021,inactive.t.d,Has an inactive account (% age 15+),1.39501574248468
+PAK,Pakistan,2017,inactive.t.d,Has an inactive account (% age 15+),1.50406000085597
+PAK,Pakistan,2014,inactive.t.d,Has an inactive account (% age 15+),0.850364193232862
+SAS,South Asia,2024,inactive.t.d,Has an inactive account (% age 15+),11.7842737054377
+SAS,South Asia,2021,inactive.t.d,Has an inactive account (% age 15+),21.8719609346665
+SAS,South Asia,2017,inactive.t.d,Has an inactive account (% age 15+),24.5806425789892
+SAS,South Asia,2014,inactive.t.d,Has an inactive account (% age 15+),14.4454769515195
+BGD,Bangladesh,2024,con1,Own a mobile phone (% age 15+),82.38770907816
+IND,India,2024,con1,Own a mobile phone (% age 15+),66.4735530008512
+LKA,Sri Lanka,2024,con1,Own a mobile phone (% age 15+),76.628623782273
+LMC,Lower middle income,2024,con1,Own a mobile phone (% age 15+),75.1307602228232
+NPL,Nepal,2024,con1,Own a mobile phone (% age 15+),78.412913815113
+PAK,Pakistan,2024,con1,Own a mobile phone (% age 15+),62.9352500876856
+SAS,South Asia,2024,con1,Own a mobile phone (% age 15+),67.7856446450301
+WLD,World,2024,con1,Own a mobile phone (% age 15+),85.6550089033468
+BGD,Bangladesh,2024,internet,Used the internet in the past three months (% age 15+),43.578876106479
+IND,India,2024,internet,Used the internet in the past three months (% age 15+),45.7305789099183
+LKA,Sri Lanka,2024,internet,Used the internet in the past three months (% age 15+),42.9656330851564
+LMC,Lower middle income,2024,internet,Used the internet in the past three months (% age 15+),52.7063501646619
+NPL,Nepal,2024,internet,Used the internet in the past three months (% age 15+),50.1247736375234
+PAK,Pakistan,2024,internet,Used the internet in the past three months (% age 15+),35.6786990487735
+SAS,South Asia,2024,internet,Used the internet in the past three months (% age 15+),44.4507015940875
+WLD,World,2024,internet,Used the internet in the past three months (% age 15+),71.063252295455
+BGD,Bangladesh,2024,g20.any,Made or received a digital payment (% age 15+),33.9475359910252
+BGD,Bangladesh,2021,g20.any,Made or received a digital payment (% age 15+),45.2641568679425
+BGD,Bangladesh,2017,g20.any,Made or received a digital payment (% age 15+),34.1108252262297
+BGD,Bangladesh,2014,g20.any,Made or received a digital payment (% age 15+),7.60632231294312
+IND,India,2024,g20.any,Made or received a digital payment (% age 15+),48.4579645683561
+IND,India,2021,g20.any,Made or received a digital payment (% age 15+),34.9317299044962
+IND,India,2017,g20.any,Made or received a digital payment (% age 15+),28.6926378173926
+IND,India,2014,g20.any,Made or received a digital payment (% age 15+),22.2408154552412
+LKA,Sri Lanka,2024,g20.any,Made or received a digital payment (% age 15+),47.2615306665223
+LKA,Sri Lanka,2021,g20.any,Made or received a digital payment (% age 15+),55.0611979973612
+LKA,Sri Lanka,2017,g20.any,Made or received a digital payment (% age 15+),47.1597027944011
+LKA,Sri Lanka,2014,g20.any,Made or received a digital payment (% age 15+),25.2414105337395
+LMC,Lower middle income,2024,g20.any,Made or received a digital payment (% age 15+),47.332680427686
+LMC,Lower middle income,2021,g20.any,Made or received a digital payment (% age 15+),38.4251745995035
+LMC,Lower middle income,2017,g20.any,Made or received a digital payment (% age 15+),31.6850218802834
+LMC,Lower middle income,2014,g20.any,Made or received a digital payment (% age 15+),23.8898535934607
+NPL,Nepal,2024,g20.any,Made or received a digital payment (% age 15+),28.0708033125346
+NPL,Nepal,2021,g20.any,Made or received a digital payment (% age 15+),28.5776879334585
+NPL,Nepal,2017,g20.any,Made or received a digital payment (% age 15+),16.3066550469432
+NPL,Nepal,2014,g20.any,Made or received a digital payment (% age 15+),9.86429934579499
+PAK,Pakistan,2024,g20.any,Made or received a digital payment (% age 15+),24.6417987562611
+PAK,Pakistan,2021,g20.any,Made or received a digital payment (% age 15+),17.6233271997723
+PAK,Pakistan,2017,g20.any,Made or received a digital payment (% age 15+),17.6907800397492
+PAK,Pakistan,2014,g20.any,Made or received a digital payment (% age 15+),9.45429243941215
+SAS,South Asia,2024,g20.any,Made or received a digital payment (% age 15+),44.194755291745
+SAS,South Asia,2021,g20.any,Made or received a digital payment (% age 15+),33.6836383928798
+SAS,South Asia,2017,g20.any,Made or received a digital payment (% age 15+),27.7890526958749
+SAS,South Asia,2014,g20.any,Made or received a digital payment (% age 15+),19.1775290506135
+BGD,Bangladesh,2024,g20.made,Made a digital payment (% age 15+),28.1331036771692
+BGD,Bangladesh,2021,g20.made,Made a digital payment (% age 15+),40.5784748582631
+BGD,Bangladesh,2017,g20.made,Made a digital payment (% age 15+),30.1348203153661
+BGD,Bangladesh,2014,g20.made,Made a digital payment (% age 15+),5.93563402507501
+IND,India,2024,g20.made,Made a digital payment (% age 15+),29.327464332199
+IND,India,2021,g20.made,Made a digital payment (% age 15+),24.2778612898697
+IND,India,2017,g20.made,Made a digital payment (% age 15+),19.9718963321412
+IND,India,2014,g20.made,Made a digital payment (% age 15+),15.7233028874087
+LKA,Sri Lanka,2024,g20.made,Made a digital payment (% age 15+),28.3115970910383
+LKA,Sri Lanka,2021,g20.made,Made a digital payment (% age 15+),42.7417138710829
+LKA,Sri Lanka,2017,g20.made,Made a digital payment (% age 15+),37.3479368086716
+LKA,Sri Lanka,2014,g20.made,Made a digital payment (% age 15+),13.7928598457029
+LMC,Lower middle income,2024,g20.made,Made a digital payment (% age 15+),32.3819799379529
+LMC,Lower middle income,2021,g20.made,Made a digital payment (% age 15+),30.3399569392216
+LMC,Lower middle income,2017,g20.made,Made a digital payment (% age 15+),23.8758396236472
+LMC,Lower middle income,2014,g20.made,Made a digital payment (% age 15+),17.660655000084
+NPL,Nepal,2024,g20.made,Made a digital payment (% age 15+),17.0104703751507
+NPL,Nepal,2021,g20.made,Made a digital payment (% age 15+),18.7358953895086
+NPL,Nepal,2017,g20.made,Made a digital payment (% age 15+),9.1124034888904
+NPL,Nepal,2014,g20.made,Made a digital payment (% age 15+),5.62135380493183
+PAK,Pakistan,2024,g20.made,Made a digital payment (% age 15+),20.2301819220828
+PAK,Pakistan,2021,g20.made,Made a digital payment (% age 15+),14.8712117921815
+PAK,Pakistan,2017,g20.made,Made a digital payment (% age 15+),14.3171409689908
+PAK,Pakistan,2014,g20.made,Made a digital payment (% age 15+),6.18612953278072
+SAS,South Asia,2024,g20.made,Made a digital payment (% age 15+),28.0063842050388
+SAS,South Asia,2021,g20.made,Made a digital payment (% age 15+),24.5107229198531
+SAS,South Asia,2017,g20.made,Made a digital payment (% age 15+),20.0933659031842
+SAS,South Asia,2014,g20.made,Made a digital payment (% age 15+),13.4784988684151
+BGD,Bangladesh,2024,g20.received,Received digital payments (% age 15+),14.8625475865541
+BGD,Bangladesh,2021,g20.received,Received digital payments (% age 15+),26.2848809551249
+BGD,Bangladesh,2017,g20.received,Received digital payments (% age 15+),15.6046392087076
+BGD,Bangladesh,2014,g20.received,Received digital payments (% age 15+),2.72183154755862
+IND,India,2024,g20.received,Received digital payments (% age 15+),36.1865112143465
+IND,India,2021,g20.received,Received digital payments (% age 15+),19.4002433638065
+IND,India,2017,g20.received,Received digital payments (% age 15+),16.4590974166632
+IND,India,2014,g20.received,Received digital payments (% age 15+),11.4773886248789
+LKA,Sri Lanka,2024,g20.received,Received digital payments (% age 15+),34.7586606680718
+LKA,Sri Lanka,2021,g20.received,Received digital payments (% age 15+),29.7353423640574
+LKA,Sri Lanka,2017,g20.received,Received digital payments (% age 15+),21.5886773385188
+LKA,Sri Lanka,2014,g20.received,Received digital payments (% age 15+),17.6152734154753
+LMC,Lower middle income,2024,g20.received,Received digital payments (% age 15+),33.5217330431588
+LMC,Lower middle income,2021,g20.received,Received digital payments (% age 15+),23.467268574432
+LMC,Lower middle income,2017,g20.received,Received digital payments (% age 15+),20.0663971526205
+LMC,Lower middle income,2014,g20.received,Received digital payments (% age 15+),15.5823728666097
+NPL,Nepal,2024,g20.received,Received digital payments (% age 15+),21.226169054618
+NPL,Nepal,2021,g20.received,Received digital payments (% age 15+),19.4268420332232
+NPL,Nepal,2017,g20.received,Received digital payments (% age 15+),11.0818660082117
+NPL,Nepal,2014,g20.received,Received digital payments (% age 15+),6.53202338522412
+PAK,Pakistan,2024,g20.received,Received digital payments (% age 15+),17.3344873581591
+PAK,Pakistan,2021,g20.received,Received digital payments (% age 15+),8.1255198939419
+PAK,Pakistan,2017,g20.received,Received digital payments (% age 15+),8.50883971641628
+PAK,Pakistan,2014,g20.received,Received digital payments (% age 15+),6.11148090255445
+SAS,South Asia,2024,g20.received,Received digital payments (% age 15+),31.9573884295276
+SAS,South Asia,2021,g20.received,Received digital payments (% age 15+),18.6693553564079
+SAS,South Asia,2017,g20.received,Received digital payments (% age 15+),15.4168915163963
+SAS,South Asia,2014,g20.received,Received digital payments (% age 15+),10.0249649585884
+BGD,Bangladesh,2024,merchant.pay,Made a digital merchant payment (% age 15+),2.76196135009928
+BGD,Bangladesh,2021,merchant.pay,Made a digital merchant payment (% age 15+),2.78161037544511
+IND,India,2024,merchant.pay,Made a digital merchant payment (% age 15+),18.3006494075002
+IND,India,2021,merchant.pay,Made a digital merchant payment (% age 15+),11.9045681158485
+LKA,Sri Lanka,2024,merchant.pay,Made a digital merchant payment (% age 15+),14.7824637184931
+LKA,Sri Lanka,2021,merchant.pay,Made a digital merchant payment (% age 15+),18.0856716736739
+LMC,Lower middle income,2024,merchant.pay,Made a digital merchant payment (% age 15+),19.9332412752184
+LMC,Lower middle income,2021,merchant.pay,Made a digital merchant payment (% age 15+),12.2953242530011
+NPL,Nepal,2024,merchant.pay,Made a digital merchant payment (% age 15+),9.28656569893237
+NPL,Nepal,2021,merchant.pay,Made a digital merchant payment (% age 15+),5.41486576185851
+PAK,Pakistan,2024,merchant.pay,Made a digital merchant payment (% age 15+),4.26709818154803
+PAK,Pakistan,2021,merchant.pay,Made a digital merchant payment (% age 15+),1.07401554651021
+SAS,South Asia,2024,merchant.pay,Made a digital merchant payment (% age 15+),15.1840656768194
+SAS,South Asia,2021,merchant.pay,Made a digital merchant payment (% age 15+),9.73446256741256
+BGD,Bangladesh,2024,fin26a,Used a mobile phone or the internet to pay bills (% age 15+),6.56080147816466
+BGD,Bangladesh,2021,fin26a,Used a mobile phone or the internet to pay bills (% age 15+),10.523267706208
+BGD,Bangladesh,2017,fin26a,Used a mobile phone or the internet to pay bills (% age 15+),2.43967852607704
+IND,India,2024,fin26a,Used a mobile phone or the internet to pay bills (% age 15+),15.1684158839488
+IND,India,2021,fin26a,Used a mobile phone or the internet to pay bills (% age 15+),9.87036738303656
+IND,India,2017,fin26a,Used a mobile phone or the internet to pay bills (% age 15+),2.70083039564412
+LKA,Sri Lanka,2024,fin26a,Used a mobile phone or the internet to pay bills (% age 15+),11.7572520417379
+LKA,Sri Lanka,2021,fin26a,Used a mobile phone or the internet to pay bills (% age 15+),8.83127880727932
+LKA,Sri Lanka,2017,fin26a,Used a mobile phone or the internet to pay bills (% age 15+),4.7456383207742
+LMC,Lower middle income,2024,fin26a,Used a mobile phone or the internet to pay bills (% age 15+),16.2134558706802
+LMC,Lower middle income,2021,fin26a,Used a mobile phone or the internet to pay bills (% age 15+),12.0282229330513
+LMC,Lower middle income,2017,fin26a,Used a mobile phone or the internet to pay bills (% age 15+),5.28722006691619
+NPL,Nepal,2024,fin26a,Used a mobile phone or the internet to pay bills (% age 15+),7.98476432700833
+NPL,Nepal,2021,fin26a,Used a mobile phone or the internet to pay bills (% age 15+),6.28124985070811
+NPL,Nepal,2017,fin26a,Used a mobile phone or the internet to pay bills (% age 15+),1.12682855066645
+PAK,Pakistan,2024,fin26a,Used a mobile phone or the internet to pay bills (% age 15+),9.76592292559951
+PAK,Pakistan,2021,fin26a,Used a mobile phone or the internet to pay bills (% age 15+),5.7420439821652
+PAK,Pakistan,2017,fin26a,Used a mobile phone or the internet to pay bills (% age 15+),7.30583143306402
+SAS,South Asia,2024,fin26a,Used a mobile phone or the internet to pay bills (% age 15+),13.6557716190789
+SAS,South Asia,2021,fin26a,Used a mobile phone or the internet to pay bills (% age 15+),9.25825456861765
+SAS,South Asia,2017,fin26a,Used a mobile phone or the internet to pay bills (% age 15+),3.14267958073324
+BGD,Bangladesh,2024,fin9b,Used a mobile phone or the internet to check account balance (% age 15+),6.60223927855248
+IND,India,2024,fin9b,Used a mobile phone or the internet to check account balance (% age 15+),33.1280292811525
+LKA,Sri Lanka,2024,fin9b,Used a mobile phone or the internet to check account balance (% age 15+),23.295582885482
+LMC,Lower middle income,2024,fin9b,Used a mobile phone or the internet to check account balance (% age 15+),26.7164668973329
+NPL,Nepal,2024,fin9b,Used a mobile phone or the internet to check account balance (% age 15+),17.8445260780561
+PAK,Pakistan,2024,fin9b,Used a mobile phone or the internet to check account balance (% age 15+),6.39212780884014
+SAS,South Asia,2024,fin9b,Used a mobile phone or the internet to check account balance (% age 15+),27.4518439851596
+BGD,Bangladesh,2024,fing2p,Received government payments (% age 15+),11.2015986495424
+BGD,Bangladesh,2021,fing2p,Received government payments (% age 15+),12.0340407900342
+BGD,Bangladesh,2017,fing2p,Received government payments (% age 15+),7.72769470464635
+IND,India,2024,fing2p,Received government payments (% age 15+),26.5679751664079
+IND,India,2021,fing2p,Received government payments (% age 15+),20.1375754121437
+IND,India,2017,fing2p,Received government payments (% age 15+),13.8492767457971
+LKA,Sri Lanka,2024,fing2p,Received government payments (% age 15+),26.6977665960488
+LKA,Sri Lanka,2021,fing2p,Received government payments (% age 15+),25.2178850665833
+LKA,Sri Lanka,2017,fing2p,Received government payments (% age 15+),22.0993025827302
+LMC,Lower middle income,2024,fing2p,Received government payments (% age 15+),22.310736728901
+LMC,Lower middle income,2021,fing2p,Received government payments (% age 15+),20.9683517182981
+LMC,Lower middle income,2017,fing2p,Received government payments (% age 15+),16.7818944975907
+NPL,Nepal,2024,fing2p,Received government payments (% age 15+),12.7531667719866
+NPL,Nepal,2021,fing2p,Received government payments (% age 15+),17.5898130433776
+NPL,Nepal,2017,fing2p,Received government payments (% age 15+),13.9224478534404
+PAK,Pakistan,2024,fing2p,Received government payments (% age 15+),8.71336814573049
+PAK,Pakistan,2021,fing2p,Received government payments (% age 15+),7.64019070042772
+PAK,Pakistan,2017,fing2p,Received government payments (% age 15+),4.01209059906242
+SAS,South Asia,2024,fing2p,Received government payments (% age 15+),23.0115118624054
+SAS,South Asia,2021,fing2p,Received government payments (% age 15+),17.9495826679535
+SAS,South Asia,2017,fing2p,Received government payments (% age 15+),12.2940257679211
+BGD,Bangladesh,2024,fing2p.mob,Received government payments: through a mobile phone (% age 15+),3.32559426193382
+BGD,Bangladesh,2021,fing2p.mob,Received government payments: through a mobile phone (% age 15+),7.38607879889388
+BGD,Bangladesh,2017,fing2p.mob,Received government payments: through a mobile phone (% age 15+),1.16807989650663
+BGD,Bangladesh,2014,fing2p.mob,Received government payments: through a mobile phone (% age 15+),0
+IND,India,2024,fing2p.mob,Received government payments: through a mobile phone (% age 15+),2.49802256059969
+IND,India,2021,fing2p.mob,Received government payments: through a mobile phone (% age 15+),1.22629307909053
+IND,India,2017,fing2p.mob,Received government payments: through a mobile phone (% age 15+),0.47104042321144
+IND,India,2014,fing2p.mob,Received government payments: through a mobile phone (% age 15+),0.281694138077491
+LKA,Sri Lanka,2024,fing2p.mob,Received government payments: through a mobile phone (% age 15+),0.173318823909713
+LKA,Sri Lanka,2021,fing2p.mob,Received government payments: through a mobile phone (% age 15+),0.122690115500583
+LKA,Sri Lanka,2017,fing2p.mob,Received government payments: through a mobile phone (% age 15+),0.200301159552384
+LKA,Sri Lanka,2014,fing2p.mob,Received government payments: through a mobile phone (% age 15+),0
+LMC,Lower middle income,2024,fing2p.mob,Received government payments: through a mobile phone (% age 15+),2.65190796962256
+LMC,Lower middle income,2021,fing2p.mob,Received government payments: through a mobile phone (% age 15+),1.71176565318722
+LMC,Lower middle income,2017,fing2p.mob,Received government payments: through a mobile phone (% age 15+),0.684751468822892
+LMC,Lower middle income,2014,fing2p.mob,Received government payments: through a mobile phone (% age 15+),0.258022419660689
+NPL,Nepal,2024,fing2p.mob,Received government payments: through a mobile phone (% age 15+),0.393553900025743
+NPL,Nepal,2021,fing2p.mob,Received government payments: through a mobile phone (% age 15+),0.500127489608948
+NPL,Nepal,2017,fing2p.mob,Received government payments: through a mobile phone (% age 15+),0.052966747635481
+NPL,Nepal,2014,fing2p.mob,Received government payments: through a mobile phone (% age 15+),0.15742240741671
+PAK,Pakistan,2024,fing2p.mob,Received government payments: through a mobile phone (% age 15+),1.51988509163472
+PAK,Pakistan,2021,fing2p.mob,Received government payments: through a mobile phone (% age 15+),0.593118417547984
+PAK,Pakistan,2017,fing2p.mob,Received government payments: through a mobile phone (% age 15+),0.254647088322952
+PAK,Pakistan,2014,fing2p.mob,Received government payments: through a mobile phone (% age 15+),0.109024283193991
+SAS,South Asia,2024,fing2p.mob,Received government payments: through a mobile phone (% age 15+),2.40116042671432
+SAS,South Asia,2021,fing2p.mob,Received government payments: through a mobile phone (% age 15+),1.64839719513688
+SAS,South Asia,2017,fing2p.mob,Received government payments: through a mobile phone (% age 15+),0.49380495827285
+SAS,South Asia,2014,fing2p.mob,Received government payments: through a mobile phone (% age 15+),0.228594502370914
+BGD,Bangladesh,2024,save.any.t.d,Saved any money (% age 15+),20.3888658035026
+BGD,Bangladesh,2021,save.any.t.d,Saved any money (% age 15+),23.3642127514331
+BGD,Bangladesh,2017,save.any.t.d,Saved any money (% age 15+),27.5156961532362
+BGD,Bangladesh,2014,save.any.t.d,Saved any money (% age 15+),23.9142207313375
+IND,India,2024,save.any.t.d,Saved any money (% age 15+),38.6467659405482
+IND,India,2021,save.any.t.d,Saved any money (% age 15+),23.5476677855107
+IND,India,2017,save.any.t.d,Saved any money (% age 15+),33.5566782430159
+IND,India,2014,save.any.t.d,Saved any money (% age 15+),38.2760407672641
+LKA,Sri Lanka,2024,save.any.t.d,Saved any money (% age 15+),36.0476519331106
+LKA,Sri Lanka,2021,save.any.t.d,Saved any money (% age 15+),46.0447039987813
+LKA,Sri Lanka,2017,save.any.t.d,Saved any money (% age 15+),42.9283712061934
+LKA,Sri Lanka,2014,save.any.t.d,Saved any money (% age 15+),45.2060275917177
+LMC,Lower middle income,2024,save.any.t.d,Saved any money (% age 15+),42.8706254027932
+LMC,Lower middle income,2021,save.any.t.d,Saved any money (% age 15+),33.1207467950897
+LMC,Lower middle income,2017,save.any.t.d,Saved any money (% age 15+),41.2185414890717
+LMC,Lower middle income,2014,save.any.t.d,Saved any money (% age 15+),45.2536039995262
+NPL,Nepal,2024,save.any.t.d,Saved any money (% age 15+),37.401398651124
+NPL,Nepal,2021,save.any.t.d,Saved any money (% age 15+),34.8316717894227
+NPL,Nepal,2017,save.any.t.d,Saved any money (% age 15+),46.3058845141803
+NPL,Nepal,2014,save.any.t.d,Saved any money (% age 15+),44.6701048572326
+PAK,Pakistan,2024,save.any.t.d,Saved any money (% age 15+),26.824206460709
+PAK,Pakistan,2021,save.any.t.d,Saved any money (% age 15+),13.8728772430795
+PAK,Pakistan,2017,save.any.t.d,Saved any money (% age 15+),35.1350227145496
+PAK,Pakistan,2014,save.any.t.d,Saved any money (% age 15+),31.5578852871313
+SAS,South Asia,2024,save.any.t.d,Saved any money (% age 15+),35.6669162764509
+SAS,South Asia,2021,save.any.t.d,Saved any money (% age 15+),22.6487525159874
+SAS,South Asia,2017,save.any.t.d,Saved any money (% age 15+),33.2120918141748
+SAS,South Asia,2014,save.any.t.d,Saved any money (% age 15+),36.2868504814977
+BGD,Bangladesh,2024,fin17a,Saved at a bank or similar financial institution (% age 15+),9.65846219842491
+BGD,Bangladesh,2021,fin17a,Saved at a bank or similar financial institution (% age 15+),6.00856013975212
+BGD,Bangladesh,2017,fin17a,Saved at a bank or similar financial institution (% age 15+),9.92326671952726
+BGD,Bangladesh,2014,fin17a,Saved at a bank or similar financial institution (% age 15+),7.44617504200515
+BGD,Bangladesh,2011,fin17a,Saved at a bank or similar financial institution (% age 15+),16.6367944887885
+IND,India,2024,fin17a,Saved at a bank or similar financial institution (% age 15+),23.8490285356975
+IND,India,2021,fin17a,Saved at a bank or similar financial institution (% age 15+),12.7513028606318
+IND,India,2017,fin17a,Saved at a bank or similar financial institution (% age 15+),19.6039582351258
+IND,India,2014,fin17a,Saved at a bank or similar financial institution (% age 15+),14.3600887975734
+IND,India,2011,fin17a,Saved at a bank or similar financial institution (% age 15+),11.6039790894829
+LKA,Sri Lanka,2024,fin17a,Saved at a bank or similar financial institution (% age 15+),23.2175290457968
+LKA,Sri Lanka,2021,fin17a,Saved at a bank or similar financial institution (% age 15+),33.9126932083623
+LKA,Sri Lanka,2017,fin17a,Saved at a bank or similar financial institution (% age 15+),28.7880431209618
+LKA,Sri Lanka,2014,fin17a,Saved at a bank or similar financial institution (% age 15+),30.8583443624541
+LKA,Sri Lanka,2011,fin17a,Saved at a bank or similar financial institution (% age 15+),28.0905885702597
+LMC,Lower middle income,2024,fin17a,Saved at a bank or similar financial institution (% age 15+),20.9093443736188
+LMC,Lower middle income,2021,fin17a,Saved at a bank or similar financial institution (% age 15+),12.9051787615196
+LMC,Lower middle income,2017,fin17a,Saved at a bank or similar financial institution (% age 15+),16.5934064351052
+LMC,Lower middle income,2014,fin17a,Saved at a bank or similar financial institution (% age 15+),14.7042065851618
+LMC,Lower middle income,2011,fin17a,Saved at a bank or similar financial institution (% age 15+),11.9304578824397
+NPL,Nepal,2024,fin17a,Saved at a bank or similar financial institution (% age 15+),20.3180856009596
+NPL,Nepal,2021,fin17a,Saved at a bank or similar financial institution (% age 15+),16.1157238100912
+NPL,Nepal,2017,fin17a,Saved at a bank or similar financial institution (% age 15+),17.0974062681623
+NPL,Nepal,2014,fin17a,Saved at a bank or similar financial institution (% age 15+),16.4264566347561
+NPL,Nepal,2011,fin17a,Saved at a bank or similar financial institution (% age 15+),9.90264605350944
+PAK,Pakistan,2024,fin17a,Saved at a bank or similar financial institution (% age 15+),6.96381006034951
+PAK,Pakistan,2021,fin17a,Saved at a bank or similar financial institution (% age 15+),2.37327799005478
+PAK,Pakistan,2017,fin17a,Saved at a bank or similar financial institution (% age 15+),6.09622715486081
+PAK,Pakistan,2014,fin17a,Saved at a bank or similar financial institution (% age 15+),3.27777976869566
+PAK,Pakistan,2011,fin17a,Saved at a bank or similar financial institution (% age 15+),1.44054946219506
+SAS,South Asia,2024,fin17a,Saved at a bank or similar financial institution (% age 15+),20.6511870940881
+SAS,South Asia,2021,fin17a,Saved at a bank or similar financial institution (% age 15+),11.1773107025141
+SAS,South Asia,2017,fin17a,Saved at a bank or similar financial institution (% age 15+),17.1492013407736
+SAS,South Asia,2014,fin17a,Saved at a bank or similar financial institution (% age 15+),12.6476683767783
+SAS,South Asia,2011,fin17a,Saved at a bank or similar financial institution (% age 15+),11.0479291847173
+BGD,Bangladesh,2024,fin17b,Saved money using a mobile money account (% age 15+),1.64551874883887
+BGD,Bangladesh,2021,fin17b,Saved money using a mobile money account (% age 15+),1.73114897504191
+IND,India,2024,fin17b,Saved money using a mobile money account (% age 15+),10.9233652744677
+IND,India,2021,fin17b,Saved money using a mobile money account (% age 15+),3.47738566671028
+LKA,Sri Lanka,2024,fin17b,Saved money using a mobile money account (% age 15+),0.604472149273374
+LKA,Sri Lanka,2021,fin17b,Saved money using a mobile money account (% age 15+),0.593750556702307
+LMC,Lower middle income,2024,fin17b,Saved money using a mobile money account (% age 15+),11.7920171305803
+LMC,Lower middle income,2021,fin17b,Saved money using a mobile money account (% age 15+),4.30970645574413
+LMC,Lower middle income,2017,fin17b,Saved money using a mobile money account (% age 15+),0
+LMC,Lower middle income,2014,fin17b,Saved money using a mobile money account (% age 15+),0
+NPL,Nepal,2024,fin17b,Saved money using a mobile money account (% age 15+),2.97418843138393
+NPL,Nepal,2021,fin17b,Saved money using a mobile money account (% age 15+),1.74491858997525
+PAK,Pakistan,2024,fin17b,Saved money using a mobile money account (% age 15+),9.43183358247864
+PAK,Pakistan,2021,fin17b,Saved money using a mobile money account (% age 15+),0.813031174597746
+SAS,South Asia,2024,fin17b,Saved money using a mobile money account (% age 15+),9.69231879605499
+SAS,South Asia,2021,fin17b,Saved money using a mobile money account (% age 15+),2.92130614857335
+SAS,South Asia,2017,fin17b,Saved money using a mobile money account (% age 15+),0
+SAS,South Asia,2014,fin17b,Saved money using a mobile money account (% age 15+),0
+BGD,Bangladesh,2024,borrow.any.t.d,Borrowed any money (% age 15+),70.2552694859751
+BGD,Bangladesh,2021,borrow.any.t.d,Borrowed any money (% age 15+),46.1320374444471
+BGD,Bangladesh,2017,borrow.any.t.d,Borrowed any money (% age 15+),36.7884269113334
+BGD,Bangladesh,2014,borrow.any.t.d,Borrowed any money (% age 15+),48.3700289730315
+IND,India,2024,borrow.any.t.d,Borrowed any money (% age 15+),63.3357171020815
+IND,India,2021,borrow.any.t.d,Borrowed any money (% age 15+),44.7940659607977
+IND,India,2017,borrow.any.t.d,Borrowed any money (% age 15+),42.3909791109685
+IND,India,2014,borrow.any.t.d,Borrowed any money (% age 15+),47.7883931614204
+LKA,Sri Lanka,2024,borrow.any.t.d,Borrowed any money (% age 15+),60.0381177637414
+LKA,Sri Lanka,2021,borrow.any.t.d,Borrowed any money (% age 15+),41.9474801145284
+LKA,Sri Lanka,2017,borrow.any.t.d,Borrowed any money (% age 15+),34.6431067704274
+LKA,Sri Lanka,2014,borrow.any.t.d,Borrowed any money (% age 15+),30.7080048692304
+LMC,Lower middle income,2024,borrow.any.t.d,Borrowed any money (% age 15+),62.4038270809142
+LMC,Lower middle income,2021,borrow.any.t.d,Borrowed any money (% age 15+),45.1956336689731
+LMC,Lower middle income,2017,borrow.any.t.d,Borrowed any money (% age 15+),44.6109729371708
+LMC,Lower middle income,2014,borrow.any.t.d,Borrowed any money (% age 15+),49.428937469984
+NPL,Nepal,2024,borrow.any.t.d,Borrowed any money (% age 15+),70.4008706900059
+NPL,Nepal,2021,borrow.any.t.d,Borrowed any money (% age 15+),53.9796883711608
+NPL,Nepal,2017,borrow.any.t.d,Borrowed any money (% age 15+),66.0715215411134
+NPL,Nepal,2014,borrow.any.t.d,Borrowed any money (% age 15+),59.000661351444
+PAK,Pakistan,2024,borrow.any.t.d,Borrowed any money (% age 15+),69.4840041910909
+PAK,Pakistan,2021,borrow.any.t.d,Borrowed any money (% age 15+),30.1630148634552
+PAK,Pakistan,2017,borrow.any.t.d,Borrowed any money (% age 15+),37.3667363023215
+PAK,Pakistan,2014,borrow.any.t.d,Borrowed any money (% age 15+),49.754724946823
+SAS,South Asia,2024,borrow.any.t.d,Borrowed any money (% age 15+),64.6989165711486
+SAS,South Asia,2021,borrow.any.t.d,Borrowed any money (% age 15+),43.8085716012826
+SAS,South Asia,2017,borrow.any.t.d,Borrowed any money (% age 15+),41.4853369891316
+SAS,South Asia,2014,borrow.any.t.d,Borrowed any money (% age 15+),47.8081548297284
+BGD,Bangladesh,2024,fin20,Applied for a loan using a mobile phone (% age 15+),2.76983451551406
+IND,India,2024,fin20,Applied for a loan using a mobile phone (% age 15+),3.9197876455764
+LKA,Sri Lanka,2024,fin20,Applied for a loan using a mobile phone (% age 15+),2.59964911619663
+LMC,Lower middle income,2024,fin20,Applied for a loan using a mobile phone (% age 15+),5.1221470019926
+NPL,Nepal,2024,fin20,Applied for a loan using a mobile phone (% age 15+),2.46678925292319
+PAK,Pakistan,2024,fin20,Applied for a loan using a mobile phone (% age 15+),4.34638646518676
+SAS,South Asia,2024,fin20,Applied for a loan using a mobile phone (% age 15+),3.82792227180354
+BGD,Bangladesh,2024,fin21,Received loan using a mobile phone (% age 15+),1.73835162327083
+IND,India,2024,fin21,Received loan using a mobile phone (% age 15+),2.67635458631056
+LKA,Sri Lanka,2024,fin21,Received loan using a mobile phone (% age 15+),1.72353271305332
+LMC,Lower middle income,2024,fin21,Received loan using a mobile phone (% age 15+),3.44501907624284
+NPL,Nepal,2024,fin21,Received loan using a mobile phone (% age 15+),1.12370858922519
+PAK,Pakistan,2024,fin21,Received loan using a mobile phone (% age 15+),2.53604090287234
+SAS,South Asia,2024,fin21,Received loan using a mobile phone (% age 15+),2.54280691886622
+BGD,Bangladesh,2024,fin11a,No account because bank or similar financial institutions are too far away (% age 15+),8.06326253893981
+IND,India,2024,fin11a,No account because bank or similar financial institutions are too far away (% age 15+),5.33758079996788
+LKA,Sri Lanka,2024,fin11a,No account because bank or similar financial institutions are too far away (% age 15+),7.08760082902704
+LMC,Lower middle income,2024,fin11a,No account because bank or similar financial institutions are too far away (% age 15+),10.5942983560396
+NPL,Nepal,2024,fin11a,No account because bank or similar financial institutions are too far away (% age 15+),8.08838929165692
+PAK,Pakistan,2024,fin11a,No account because bank or similar financial institutions are too far away (% age 15+),25.9757376292996
+SAS,South Asia,2024,fin11a,No account because bank or similar financial institutions are too far away (% age 15+),7.94685712622502
+BGD,Bangladesh,2024,fin11b,No account because financial services are too expensive (% age 15+),11.9552376453854
+IND,India,2024,fin11b,No account because financial services are too expensive (% age 15+),6.03844381775886
+LKA,Sri Lanka,2024,fin11b,No account because financial services are too expensive (% age 15+),7.8409624242164
+LMC,Lower middle income,2024,fin11b,No account because financial services are too expensive (% age 15+),12.5644946668474
+NPL,Nepal,2024,fin11b,No account because financial services are too expensive (% age 15+),6.26422647589378
+PAK,Pakistan,2024,fin11b,No account because financial services are too expensive (% age 15+),39.6536177748847
+SAS,South Asia,2024,fin11b,No account because financial services are too expensive (% age 15+),10.341077332895
+BGD,Bangladesh,2024,fin11c,No account because of a lack of necessary documentation (% age 15+),7.47669985674829
+IND,India,2024,fin11c,No account because of a lack of necessary documentation (% age 15+),3.4088698502978
+LKA,Sri Lanka,2024,fin11c,No account because of a lack of necessary documentation (% age 15+),3.89564395201149
+LMC,Lower middle income,2024,fin11c,No account because of a lack of necessary documentation (% age 15+),8.52528252368217
+NPL,Nepal,2024,fin11c,No account because of a lack of necessary documentation (% age 15+),13.234050020137
+PAK,Pakistan,2024,fin11c,No account because of a lack of necessary documentation (% age 15+),21.4072555247303
+SAS,South Asia,2024,fin11c,No account because of a lack of necessary documentation (% age 15+),5.93328052325585
+BGD,Bangladesh,2024,fin11d,No account because of insufficient funds (% age 15+),54.683214938366
+IND,India,2024,fin11d,No account because of insufficient funds (% age 15+),6.82046890298426
+LKA,Sri Lanka,2024,fin11d,No account because of insufficient funds (% age 15+),11.5314162962418
+LMC,Lower middle income,2024,fin11d,No account because of insufficient funds (% age 15+),21.4446048253256
+NPL,Nepal,2024,fin11d,No account because of insufficient funds (% age 15+),26.8053451903051
+PAK,Pakistan,2024,fin11d,No account because of insufficient funds (% age 15+),52.0805159808273
+SAS,South Asia,2024,fin11d,No account because of insufficient funds (% age 15+),16.4542330093891
+BGD,Bangladesh,2024,fin11f,No account because of a lack of trust in bank or similar financial institutions (% age 15+),6.03221857232351
+IND,India,2024,fin11f,No account because of a lack of trust in bank or similar financial institutions (% age 15+),3.73695168232664
+LKA,Sri Lanka,2024,fin11f,No account because of a lack of trust in bank or similar financial institutions (% age 15+),3.46457856315983
+LMC,Lower middle income,2024,fin11f,No account because of a lack of trust in bank or similar financial institutions (% age 15+),6.83083424654816
+NPL,Nepal,2024,fin11f,No account because of a lack of trust in bank or similar financial institutions (% age 15+),5.01140069466323
+PAK,Pakistan,2024,fin11f,No account because of a lack of trust in bank or similar financial institutions (% age 15+),17.0347871472565
+SAS,South Asia,2024,fin11f,No account because of a lack of trust in bank or similar financial institutions (% age 15+),5.44093549295155
+BGD,Bangladesh,2024,fin14a,Reason for not having a mobile money account: mobile money agents are too far away (% age 15+),5.7760039394577
+PAK,Pakistan,2024,fin14a,Reason for not having a mobile money account: mobile money agents are too far away (% age 15+),17.7223782588369
+BGD,Bangladesh,2024,fin14b,Reason for not having a mobile money account: available mobile money products are too expensive (% age 15+),8.86361459774846
+PAK,Pakistan,2024,fin14b,Reason for not having a mobile money account: available mobile money products are too expensive (% age 15+),35.1550794458586
+BGD,Bangladesh,2024,fin14c,Reason for not having a mobile money account: don't have the necessary documentation (% age 15+),6.49040640383878
+PAK,Pakistan,2024,fin14c,Reason for not having a mobile money account: don't have the necessary documentation (% age 15+),18.1403890333988
+BGD,Bangladesh,2024,fin14d,Reason for not having a mobile money account: don't have enough money to use a mobile money account (% age 15+),42.0504393085255
+PAK,Pakistan,2024,fin14d,Reason for not having a mobile money account: don't have enough money to use a mobile money account (% age 15+),47.2999196122977
+BGD,Bangladesh,2024,account.t.d.1,"Account, women (% age 15+)",33.346000280938
+BGD,Bangladesh,2021,account.t.d.1,"Account, women (% age 15+)",43.4566925057512
+BGD,Bangladesh,2017,account.t.d.1,"Account, women (% age 15+)",35.8363454066493
+BGD,Bangladesh,2014,account.t.d.1,"Account, women (% age 15+)",26.4532869099198
+BGD,Bangladesh,2011,account.t.d.1,"Account, women (% age 15+)",26.0116972985799
+IND,India,2024,account.t.d.1,"Account, women (% age 15+)",89.2482328079147
+IND,India,2021,account.t.d.1,"Account, women (% age 15+)",77.552612718915
+IND,India,2017,account.t.d.1,"Account, women (% age 15+)",76.6396327822793
+IND,India,2014,account.t.d.1,"Account, women (% age 15+)",43.1326096683799
+IND,India,2011,account.t.d.1,"Account, women (% age 15+)",26.4905002133377
+LKA,Sri Lanka,2024,account.t.d.1,"Account, women (% age 15+)",80.201889490679
+LKA,Sri Lanka,2021,account.t.d.1,"Account, women (% age 15+)",89.2774734204631
+LKA,Sri Lanka,2017,account.t.d.1,"Account, women (% age 15+)",73.4420706174106
+LKA,Sri Lanka,2014,account.t.d.1,"Account, women (% age 15+)",83.1084370513634
+LKA,Sri Lanka,2011,account.t.d.1,"Account, women (% age 15+)",67.2384213489121
+LMC,Lower middle income,2024,account.t.d.1,"Account, women (% age 15+)",67.5857063482155
+LMC,Lower middle income,2021,account.t.d.1,"Account, women (% age 15+)",58.9416825950185
+LMC,Lower middle income,2017,account.t.d.1,"Account, women (% age 15+)",55.6398889344253
+LMC,Lower middle income,2014,account.t.d.1,"Account, women (% age 15+)",37.3781322927784
+LMC,Lower middle income,2011,account.t.d.1,"Account, women (% age 15+)",24.7172217168031
+NPL,Nepal,2024,account.t.d.1,"Account, women (% age 15+)",59.7778342772083
+NPL,Nepal,2021,account.t.d.1,"Account, women (% age 15+)",49.9032744022651
+NPL,Nepal,2017,account.t.d.1,"Account, women (% age 15+)",41.6000219056237
+NPL,Nepal,2014,account.t.d.1,"Account, women (% age 15+)",31.2665024443608
+NPL,Nepal,2011,account.t.d.1,"Account, women (% age 15+)",21.219607473656
+PAK,Pakistan,2024,account.t.d.1,"Account, women (% age 15+)",11.9121696598431
+PAK,Pakistan,2021,account.t.d.1,"Account, women (% age 15+)",13.4784970707722
+PAK,Pakistan,2017,account.t.d.1,"Account, women (% age 15+)",7.02506387268419
+PAK,Pakistan,2014,account.t.d.1,"Account, women (% age 15+)",4.84374685517549
+PAK,Pakistan,2011,account.t.d.1,"Account, women (% age 15+)",2.95357740083598
+SAS,South Asia,2024,account.t.d.1,"Account, women (% age 15+)",75.0596309089595
+SAS,South Asia,2021,account.t.d.1,"Account, women (% age 15+)",65.973695753666
+SAS,South Asia,2017,account.t.d.1,"Account, women (% age 15+)",64.0018696722407
+SAS,South Asia,2014,account.t.d.1,"Account, women (% age 15+)",37.3226967372735
+SAS,South Asia,2011,account.t.d.1,"Account, women (% age 15+)",24.1562785967228
+WLD,World,2024,account.t.d.1,"Account, women (% age 15+)",76.6330384569803
+WLD,World,2021,account.t.d.1,"Account, women (% age 15+)",71.3248770031134
+WLD,World,2017,account.t.d.1,"Account, women (% age 15+)",65.915361975822
+WLD,World,2014,account.t.d.1,"Account, women (% age 15+)",58.1485582572576
+WLD,World,2011,account.t.d.1,"Account, women (% age 15+)",46.6275774587281
+BGD,Bangladesh,2024,account.t.d.2,"Account, men (% age 15+)",53.5110284170371
+BGD,Bangladesh,2021,account.t.d.2,"Account, men (% age 15+)",62.8624571838322
+BGD,Bangladesh,2017,account.t.d.2,"Account, men (% age 15+)",64.5861549888833
+BGD,Bangladesh,2014,account.t.d.2,"Account, men (% age 15+)",35.3692533542347
+BGD,Bangladesh,2011,account.t.d.2,"Account, men (% age 15+)",37.2916464189303
+IND,India,2024,account.t.d.2,"Account, men (% age 15+)",88.8052472379392
+IND,India,2021,account.t.d.2,"Account, men (% age 15+)",77.5072324191018
+IND,India,2017,account.t.d.2,"Account, men (% age 15+)",83.0089957378931
+IND,India,2014,account.t.d.2,"Account, men (% age 15+)",62.7633660713873
+IND,India,2011,account.t.d.2,"Account, men (% age 15+)",43.7370735535776
+LKA,Sri Lanka,2024,account.t.d.2,"Account, men (% age 15+)",83.3833352312595
+LKA,Sri Lanka,2021,account.t.d.2,"Account, men (% age 15+)",89.2634183556022
+LKA,Sri Lanka,2017,account.t.d.2,"Account, men (% age 15+)",73.8885926245093
+LKA,Sri Lanka,2014,account.t.d.2,"Account, men (% age 15+)",82.2261167850048
+LKA,Sri Lanka,2011,account.t.d.2,"Account, men (% age 15+)",69.9869884867952
+LMC,Lower middle income,2024,account.t.d.2,"Account, men (% age 15+)",73.2011063144384
+LMC,Lower middle income,2021,account.t.d.2,"Account, men (% age 15+)",65.2434240631937
+LMC,Lower middle income,2017,account.t.d.2,"Account, men (% age 15+)",64.4051751247762
+LMC,Lower middle income,2014,account.t.d.2,"Account, men (% age 15+)",49.8590192730596
+LMC,Lower middle income,2011,account.t.d.2,"Account, men (% age 15+)",36.1822627791999
+NPL,Nepal,2024,account.t.d.2,"Account, men (% age 15+)",60.2270903422122
+NPL,Nepal,2021,account.t.d.2,"Account, men (% age 15+)",58.6104753881621
+NPL,Nepal,2017,account.t.d.2,"Account, men (% age 15+)",49.9813377133243
+NPL,Nepal,2014,account.t.d.2,"Account, men (% age 15+)",36.7244769569864
+NPL,Nepal,2011,account.t.d.2,"Account, men (% age 15+)",29.5582462160762
+PAK,Pakistan,2024,account.t.d.2,"Account, men (% age 15+)",42.2935435576169
+PAK,Pakistan,2021,account.t.d.2,"Account, men (% age 15+)",28.1764144611815
+PAK,Pakistan,2017,account.t.d.2,"Account, men (% age 15+)",34.6076588199886
+PAK,Pakistan,2014,account.t.d.2,"Account, men (% age 15+)",20.9723564170282
+PAK,Pakistan,2011,account.t.d.2,"Account, men (% age 15+)",17.2815270860682
+SAS,South Asia,2024,account.t.d.2,"Account, men (% age 15+)",80.0505159551464
+SAS,South Asia,2021,account.t.d.2,"Account, men (% age 15+)",69.922227294087
+SAS,South Asia,2017,account.t.d.2,"Account, men (% age 15+)",74.6925016386598
+SAS,South Asia,2014,account.t.d.2,"Account, men (% age 15+)",55.0209617640209
+SAS,South Asia,2011,account.t.d.2,"Account, men (% age 15+)",40.0355815030215
+WLD,World,2024,account.t.d.2,"Account, men (% age 15+)",80.855243699571
+WLD,World,2021,account.t.d.2,"Account, men (% age 15+)",76.290599628932
+WLD,World,2017,account.t.d.2,"Account, men (% age 15+)",72.8115199986477
+WLD,World,2014,account.t.d.2,"Account, men (% age 15+)",65.2447254205405
+WLD,World,2011,account.t.d.2,"Account, men (% age 15+)",54.7063522546175
+BGD,Bangladesh,2024,account.t.d.3,"Account, young (% ages 15-24)",38.7281503087572
+BGD,Bangladesh,2021,account.t.d.3,"Account, young (% ages 15-24)",47.7993148449764
+BGD,Bangladesh,2017,account.t.d.3,"Account, young (% ages 15-24)",40.9932137464436
+BGD,Bangladesh,2014,account.t.d.3,"Account, young (% ages 15-24)",20.8307106687882
+BGD,Bangladesh,2011,account.t.d.3,"Account, young (% ages 15-24)",20.318977301259
+IND,India,2024,account.t.d.3,"Account, young (% ages 15-24)",83.3298881784499
+IND,India,2021,account.t.d.3,"Account, young (% ages 15-24)",67.501931427549
+IND,India,2017,account.t.d.3,"Account, young (% ages 15-24)",71.4001548367143
+IND,India,2014,account.t.d.3,"Account, young (% ages 15-24)",43.2338984456575
+IND,India,2011,account.t.d.3,"Account, young (% ages 15-24)",27.3008600228386
+LKA,Sri Lanka,2024,account.t.d.3,"Account, young (% ages 15-24)",75.0641243872534
+LKA,Sri Lanka,2021,account.t.d.3,"Account, young (% ages 15-24)",86.4015210755849
+LKA,Sri Lanka,2017,account.t.d.3,"Account, young (% ages 15-24)",76.6144989205749
+LKA,Sri Lanka,2014,account.t.d.3,"Account, young (% ages 15-24)",85.1960186626415
+LKA,Sri Lanka,2011,account.t.d.3,"Account, young (% ages 15-24)",68.7159055747569
+LMC,Lower middle income,2024,account.t.d.3,"Account, young (% ages 15-24)",64.4537697458852
+LMC,Lower middle income,2021,account.t.d.3,"Account, young (% ages 15-24)",53.7360214144804
+LMC,Lower middle income,2017,account.t.d.3,"Account, young (% ages 15-24)",51.6585401195697
+LMC,Lower middle income,2014,account.t.d.3,"Account, young (% ages 15-24)",35.2619000585507
+LMC,Lower middle income,2011,account.t.d.3,"Account, young (% ages 15-24)",23.3373633308426
+NPL,Nepal,2024,account.t.d.3,"Account, young (% ages 15-24)",39.1164572624061
+NPL,Nepal,2021,account.t.d.3,"Account, young (% ages 15-24)",42.2324381377752
+NPL,Nepal,2017,account.t.d.3,"Account, young (% ages 15-24)",39.3352589394849
+NPL,Nepal,2014,account.t.d.3,"Account, young (% ages 15-24)",25.4208928857927
+NPL,Nepal,2011,account.t.d.3,"Account, young (% ages 15-24)",23.6472341845886
+PAK,Pakistan,2024,account.t.d.3,"Account, young (% ages 15-24)",24.3424901722908
+PAK,Pakistan,2021,account.t.d.3,"Account, young (% ages 15-24)",18.1023410529807
+PAK,Pakistan,2017,account.t.d.3,"Account, young (% ages 15-24)",14.8923269617535
+PAK,Pakistan,2014,account.t.d.3,"Account, young (% ages 15-24)",13.1964370838821
+PAK,Pakistan,2011,account.t.d.3,"Account, young (% ages 15-24)",7.95491067144722
+SAS,South Asia,2024,account.t.d.3,"Account, young (% ages 15-24)",71.6592898529315
+SAS,South Asia,2021,account.t.d.3,"Account, young (% ages 15-24)",58.0478396580279
+SAS,South Asia,2017,account.t.d.3,"Account, young (% ages 15-24)",59.9041394879759
+SAS,South Asia,2014,account.t.d.3,"Account, young (% ages 15-24)",36.677345906334
+SAS,South Asia,2011,account.t.d.3,"Account, young (% ages 15-24)",24.1533490918568
+WLD,World,2024,account.t.d.3,"Account, young (% ages 15-24)",69.103780398123
+WLD,World,2021,account.t.d.3,"Account, young (% ages 15-24)",62.9601974019585
+WLD,World,2017,account.t.d.3,"Account, young (% ages 15-24)",57.2281414555615
+WLD,World,2014,account.t.d.3,"Account, young (% ages 15-24)",46.6451875790459
+WLD,World,2011,account.t.d.3,"Account, young (% ages 15-24)",37.0681064770381
+BGD,Bangladesh,2024,account.t.d.4,"Account, older (% age 25+)",44.9473909356167
+BGD,Bangladesh,2021,account.t.d.4,"Account, older (% age 25+)",54.5490534657205
+BGD,Bangladesh,2017,account.t.d.4,"Account, older (% age 25+)",53.5263717713504
+BGD,Bangladesh,2014,account.t.d.4,"Account, older (% age 25+)",35.4420064571501
+BGD,Bangladesh,2011,account.t.d.4,"Account, older (% age 25+)",36.7621347470499
+IND,India,2024,account.t.d.4,"Account, older (% age 25+)",91.1674455308
+IND,India,2021,account.t.d.4,"Account, older (% age 25+)",81.3048883600903
+IND,India,2017,account.t.d.4,"Account, older (% age 25+)",83.0843120310959
+IND,India,2014,account.t.d.4,"Account, older (% age 25+)",56.811978903214
+IND,India,2011,account.t.d.4,"Account, older (% age 25+)",38.0260608145423
+LKA,Sri Lanka,2024,account.t.d.4,"Account, older (% age 25+)",83.4123614729863
+LKA,Sri Lanka,2021,account.t.d.4,"Account, older (% age 25+)",90.0525742987248
+LKA,Sri Lanka,2017,account.t.d.4,"Account, older (% age 25+)",72.9011316873123
+LKA,Sri Lanka,2014,account.t.d.4,"Account, older (% age 25+)",81.9884566646781
+LKA,Sri Lanka,2011,account.t.d.4,"Account, older (% age 25+)",68.4714793547106
+LMC,Lower middle income,2024,account.t.d.4,"Account, older (% age 25+)",72.5735685611196
+LMC,Lower middle income,2021,account.t.d.4,"Account, older (% age 25+)",65.2508192540219
+LMC,Lower middle income,2017,account.t.d.4,"Account, older (% age 25+)",63.208751048325
+LMC,Lower middle income,2014,account.t.d.4,"Account, older (% age 25+)",46.8874784431877
+LMC,Lower middle income,2011,account.t.d.4,"Account, older (% age 25+)",33.2267452056291
+NPL,Nepal,2024,account.t.d.4,"Account, older (% age 25+)",67.3720985352467
+NPL,Nepal,2021,account.t.d.4,"Account, older (% age 25+)",59.0206262198598
+NPL,Nepal,2017,account.t.d.4,"Account, older (% age 25+)",47.7248654968034
+NPL,Nepal,2014,account.t.d.4,"Account, older (% age 25+)",37.3387872910059
+NPL,Nepal,2011,account.t.d.4,"Account, older (% age 25+)",26.5681686822679
+PAK,Pakistan,2024,account.t.d.4,"Account, older (% age 25+)",28.5427198593614
+PAK,Pakistan,2021,account.t.d.4,"Account, older (% age 25+)",22.4570307682912
+PAK,Pakistan,2017,account.t.d.4,"Account, older (% age 25+)",24.5315749177796
+PAK,Pakistan,2014,account.t.d.4,"Account, older (% age 25+)",12.9554893520979
+PAK,Pakistan,2011,account.t.d.4,"Account, older (% age 25+)",11.4478902795022
+SAS,South Asia,2024,account.t.d.4,"Account, older (% age 25+)",79.8036793727177
+SAS,South Asia,2021,account.t.d.4,"Account, older (% age 25+)",71.8672097883893
+SAS,South Asia,2017,account.t.d.4,"Account, older (% age 25+)",73.1509702745239
+SAS,South Asia,2014,account.t.d.4,"Account, older (% age 25+)",50.1025579787656
+SAS,South Asia,2011,account.t.d.4,"Account, older (% age 25+)",35.258573307
+WLD,World,2024,account.t.d.4,"Account, older (% age 25+)",81.1905054155744
+WLD,World,2021,account.t.d.4,"Account, older (% age 25+)",76.8695481164471
+WLD,World,2017,account.t.d.4,"Account, older (% age 25+)",72.6460446449308
+WLD,World,2014,account.t.d.4,"Account, older (% age 25+)",65.9509720295941
+WLD,World,2011,account.t.d.4,"Account, older (% age 25+)",54.5471950992284
+BGD,Bangladesh,2024,account.t.d.7,"Account, poorest 40% (% age 15+)",35.5467073317195
+BGD,Bangladesh,2021,account.t.d.7,"Account, poorest 40% (% age 15+)",48.651171951709
+BGD,Bangladesh,2017,account.t.d.7,"Account, poorest 40% (% age 15+)",40.0787327296842
+BGD,Bangladesh,2014,account.t.d.7,"Account, poorest 40% (% age 15+)",23.0339877101303
+BGD,Bangladesh,2011,account.t.d.7,"Account, poorest 40% (% age 15+)",19.0637565730993
+IND,India,2024,account.t.d.7,"Account, poorest 40% (% age 15+)",86.3166812876253
+IND,India,2021,account.t.d.7,"Account, poorest 40% (% age 15+)",78.252760418728
+IND,India,2017,account.t.d.7,"Account, poorest 40% (% age 15+)",77.0829503240223
+IND,India,2014,account.t.d.7,"Account, poorest 40% (% age 15+)",43.6106768976089
+IND,India,2011,account.t.d.7,"Account, poorest 40% (% age 15+)",26.9714503176061
+LKA,Sri Lanka,2024,account.t.d.7,"Account, poorest 40% (% age 15+)",80.186232208266
+LKA,Sri Lanka,2021,account.t.d.7,"Account, poorest 40% (% age 15+)",87.0790314179909
+LKA,Sri Lanka,2017,account.t.d.7,"Account, poorest 40% (% age 15+)",70.5842200091925
+LKA,Sri Lanka,2014,account.t.d.7,"Account, poorest 40% (% age 15+)",78.6991790425862
+LKA,Sri Lanka,2011,account.t.d.7,"Account, poorest 40% (% age 15+)",59.1345855965433
+LMC,Lower middle income,2024,account.t.d.7,"Account, poorest 40% (% age 15+)",63.3943129666418
+LMC,Lower middle income,2021,account.t.d.7,"Account, poorest 40% (% age 15+)",57.8261702616134
+LMC,Lower middle income,2017,account.t.d.7,"Account, poorest 40% (% age 15+)",53.231972141154
+LMC,Lower middle income,2014,account.t.d.7,"Account, poorest 40% (% age 15+)",34.0134312426199
+LMC,Lower middle income,2011,account.t.d.7,"Account, poorest 40% (% age 15+)",21.312810174002
+NPL,Nepal,2024,account.t.d.7,"Account, poorest 40% (% age 15+)",53.0095282322869
+NPL,Nepal,2021,account.t.d.7,"Account, poorest 40% (% age 15+)",44.5530382327407
+NPL,Nepal,2017,account.t.d.7,"Account, poorest 40% (% age 15+)",37.9215298380233
+NPL,Nepal,2014,account.t.d.7,"Account, poorest 40% (% age 15+)",24.1349127512331
+NPL,Nepal,2011,account.t.d.7,"Account, poorest 40% (% age 15+)",14.4370063211313
+PAK,Pakistan,2024,account.t.d.7,"Account, poorest 40% (% age 15+)",13.6062537929128
+PAK,Pakistan,2021,account.t.d.7,"Account, poorest 40% (% age 15+)",17.6113668088983
+PAK,Pakistan,2017,account.t.d.7,"Account, poorest 40% (% age 15+)",14.2158895837959
+PAK,Pakistan,2014,account.t.d.7,"Account, poorest 40% (% age 15+)",9.75476712520752
+PAK,Pakistan,2011,account.t.d.7,"Account, poorest 40% (% age 15+)",4.80787352736625
+SAS,South Asia,2024,account.t.d.7,"Account, poorest 40% (% age 15+)",73.2503054944143
+SAS,South Asia,2021,account.t.d.7,"Account, poorest 40% (% age 15+)",67.6053300765879
+SAS,South Asia,2017,account.t.d.7,"Account, poorest 40% (% age 15+)",65.4891983144193
+SAS,South Asia,2014,account.t.d.7,"Account, poorest 40% (% age 15+)",37.7610915070088
+SAS,South Asia,2011,account.t.d.7,"Account, poorest 40% (% age 15+)",23.8002302684501
+WLD,World,2024,account.t.d.7,"Account, poorest 40% (% age 15+)",72.3612993688464
+WLD,World,2021,account.t.d.7,"Account, poorest 40% (% age 15+)",69.0288165873766
+WLD,World,2017,account.t.d.7,"Account, poorest 40% (% age 15+)",61.7234541476018
+WLD,World,2014,account.t.d.7,"Account, poorest 40% (% age 15+)",54.402971521698
+WLD,World,2011,account.t.d.7,"Account, poorest 40% (% age 15+)",41.410813422697
+BGD,Bangladesh,2024,account.t.d.8,"Account, richest 60% (% age 15+)",48.1890552430875
+BGD,Bangladesh,2021,account.t.d.8,"Account, richest 60% (% age 15+)",55.5747329795619
+BGD,Bangladesh,2017,account.t.d.8,"Account, richest 60% (% age 15+)",56.6799304000332
+BGD,Bangladesh,2014,account.t.d.8,"Account, richest 60% (% age 15+)",36.2922094369265
+BGD,Bangladesh,2011,account.t.d.8,"Account, richest 60% (% age 15+)",40.180988136996
+IND,India,2024,account.t.d.8,"Account, richest 60% (% age 15+)",90.8311710525466
+IND,India,2021,account.t.d.8,"Account, richest 60% (% age 15+)",77.0477039623167
+IND,India,2017,account.t.d.8,"Account, richest 60% (% age 15+)",81.735424055538
+IND,India,2014,account.t.d.8,"Account, richest 60% (% age 15+)",59.4840292483675
+IND,India,2011,account.t.d.8,"Account, richest 60% (% age 15+)",40.7300173924267
+LKA,Sri Lanka,2024,account.t.d.8,"Account, richest 60% (% age 15+)",82.6966067816372
+LKA,Sri Lanka,2021,account.t.d.8,"Account, richest 60% (% age 15+)",90.7189876723785
+LKA,Sri Lanka,2017,account.t.d.8,"Account, richest 60% (% age 15+)",75.6791779568018
+LKA,Sri Lanka,2014,account.t.d.8,"Account, richest 60% (% age 15+)",85.3465588325621
+LKA,Sri Lanka,2011,account.t.d.8,"Account, richest 60% (% age 15+)",74.7585639990558
+LMC,Lower middle income,2024,account.t.d.8,"Account, richest 60% (% age 15+)",75.0444650272142
+LMC,Lower middle income,2021,account.t.d.8,"Account, richest 60% (% age 15+)",64.9582636858794
+LMC,Lower middle income,2017,account.t.d.8,"Account, richest 60% (% age 15+)",64.5865698240665
+LMC,Lower middle income,2014,account.t.d.8,"Account, richest 60% (% age 15+)",50.0718723377507
+LMC,Lower middle income,2011,account.t.d.8,"Account, richest 60% (% age 15+)",36.5082530663795
+NPL,Nepal,2024,account.t.d.8,"Account, richest 60% (% age 15+)",64.6403454077327
+NPL,Nepal,2021,account.t.d.8,"Account, richest 60% (% age 15+)",60.278207261473
+NPL,Nepal,2017,account.t.d.8,"Account, richest 60% (% age 15+)",50.3296456966432
+NPL,Nepal,2014,account.t.d.8,"Account, richest 60% (% age 15+)",40.205276045903
+NPL,Nepal,2011,account.t.d.8,"Account, richest 60% (% age 15+)",32.5395481818711
+PAK,Pakistan,2024,account.t.d.8,"Account, richest 60% (% age 15+)",36.4061624872429
+PAK,Pakistan,2021,account.t.d.8,"Account, richest 60% (% age 15+)",23.2122996533354
+PAK,Pakistan,2017,account.t.d.8,"Account, richest 60% (% age 15+)",25.9984489543731
+PAK,Pakistan,2014,account.t.d.8,"Account, richest 60% (% age 15+)",15.2102947770848
+PAK,Pakistan,2011,account.t.d.8,"Account, richest 60% (% age 15+)",13.9448900529408
+SAS,South Asia,2024,account.t.d.8,"Account, richest 60% (% age 15+)",80.4348488186772
+SAS,South Asia,2021,account.t.d.8,"Account, richest 60% (% age 15+)",68.2541960919946
+SAS,South Asia,2017,account.t.d.8,"Account, richest 60% (% age 15+)",72.0268204283599
+SAS,South Asia,2014,account.t.d.8,"Account, richest 60% (% age 15+)",52.0157704643863
+SAS,South Asia,2011,account.t.d.8,"Account, richest 60% (% age 15+)",37.7922041387667
+WLD,World,2024,account.t.d.8,"Account, richest 60% (% age 15+)",82.9868149094254
+WLD,World,2021,account.t.d.8,"Account, richest 60% (% age 15+)",77.0235276413629
+WLD,World,2017,account.t.d.8,"Account, richest 60% (% age 15+)",74.5469590887863
+WLD,World,2014,account.t.d.8,"Account, richest 60% (% age 15+)",66.6017016509955
+WLD,World,2011,account.t.d.8,"Account, richest 60% (% age 15+)",57.0098791232303
+BGD,Bangladesh,2024,account.t.d.9,"Account, rural (% age 15+)",44.4714354459462
+IND,India,2024,account.t.d.9,"Account, rural (% age 15+)",89.8835556257129
+LKA,Sri Lanka,2024,account.t.d.9,"Account, rural (% age 15+)",82.8279191938199
+LMC,Lower middle income,2024,account.t.d.9,"Account, rural (% age 15+)",71.6542467134077
+NPL,Nepal,2024,account.t.d.9,"Account, rural (% age 15+)",59.5585425709891
+PAK,Pakistan,2024,account.t.d.9,"Account, rural (% age 15+)",21.0630903899479
+SAS,South Asia,2024,account.t.d.9,"Account, rural (% age 15+)",80.1831435094026
+WLD,World,2024,account.t.d.9,"Account, rural (% age 15+)",75.0227640152964
+BGD,Bangladesh,2024,account.t.d.10,"Account, urban (% age 15+)",41.7634363250057
+IND,India,2024,account.t.d.10,"Account, urban (% age 15+)",87.1506503568205
+LKA,Sri Lanka,2024,account.t.d.10,"Account, urban (% age 15+)",79.5642507300999
+LMC,Lower middle income,2024,account.t.d.10,"Account, urban (% age 15+)",68.3007922257681
+NPL,Nepal,2024,account.t.d.10,"Account, urban (% age 15+)",62.0085376804512
+PAK,Pakistan,2024,account.t.d.10,"Account, urban (% age 15+)",32.9357547430449
+SAS,South Asia,2024,account.t.d.10,"Account, urban (% age 15+)",72.6484941812488
+WLD,World,2024,account.t.d.10,"Account, urban (% age 15+)",81.7706947347496
+BGD,Bangladesh,2024,mobileaccount.t.d.1,"Mobile money account, women (% age 15+)",14.5177377458168
+BGD,Bangladesh,2021,mobileaccount.t.d.1,"Mobile money account, women (% age 15+)",20.2786241412586
+BGD,Bangladesh,2017,mobileaccount.t.d.1,"Mobile money account, women (% age 15+)",10.2737870186818
+IND,India,2024,mobileaccount.t.d.1,"Mobile money account, women (% age 15+)",14.2309392993703
+IND,India,2021,mobileaccount.t.d.1,"Mobile money account, women (% age 15+)",5.11589591473137
+LMC,Lower middle income,2024,mobileaccount.t.d.1,"Mobile money account, women (% age 15+)",17.9533054158379
+LMC,Lower middle income,2021,mobileaccount.t.d.1,"Mobile money account, women (% age 15+)",9.93400429509104
+NPL,Nepal,2024,mobileaccount.t.d.1,"Mobile money account, women (% age 15+)",4.72093573573762
+PAK,Pakistan,2024,mobileaccount.t.d.1,"Mobile money account, women (% age 15+)",4.16886300058522
+SAS,South Asia,2024,mobileaccount.t.d.1,"Mobile money account, women (% age 15+)",12.8167590974926
+SAS,South Asia,2021,mobileaccount.t.d.1,"Mobile money account, women (% age 15+)",6.12995270177016
+WLD,World,2024,mobileaccount.t.d.1,"Mobile money account, women (% age 15+)",12.7332149124133
+WLD,World,2021,mobileaccount.t.d.1,"Mobile money account, women (% age 15+)",8.59187753134809
+BGD,Bangladesh,2024,mobileaccount.t.d.2,"Mobile money account, men (% age 15+)",27.2008297515071
+BGD,Bangladesh,2021,mobileaccount.t.d.2,"Mobile money account, men (% age 15+)",38.3929267851741
+BGD,Bangladesh,2017,mobileaccount.t.d.2,"Mobile money account, men (% age 15+)",32.471904659725
+IND,India,2024,mobileaccount.t.d.2,"Mobile money account, men (% age 15+)",31.8183088592974
+IND,India,2021,mobileaccount.t.d.2,"Mobile money account, men (% age 15+)",15.4072060448714
+LMC,Lower middle income,2024,mobileaccount.t.d.2,"Mobile money account, men (% age 15+)",30.9543355753248
+LMC,Lower middle income,2021,mobileaccount.t.d.2,"Mobile money account, men (% age 15+)",17.5429905664793
+NPL,Nepal,2024,mobileaccount.t.d.2,"Mobile money account, men (% age 15+)",17.0697090484558
+PAK,Pakistan,2024,mobileaccount.t.d.2,"Mobile money account, men (% age 15+)",32.1905678576001
+SAS,South Asia,2024,mobileaccount.t.d.2,"Mobile money account, men (% age 15+)",30.9445784386189
+SAS,South Asia,2021,mobileaccount.t.d.2,"Mobile money account, men (% age 15+)",16.663933397257
+WLD,World,2024,mobileaccount.t.d.2,"Mobile money account, men (% age 15+)",19.2129268091346
+WLD,World,2021,mobileaccount.t.d.2,"Mobile money account, men (% age 15+)",12.359777313363
+BGD,Bangladesh,2024,mobileaccount.t.d.7,"Mobile money account, poorest 40% (% age 15+)",16.2327039863523
+BGD,Bangladesh,2021,mobileaccount.t.d.7,"Mobile money account, poorest 40% (% age 15+)",25.5684276826561
+BGD,Bangladesh,2017,mobileaccount.t.d.7,"Mobile money account, poorest 40% (% age 15+)",14.5716918950022
+IND,India,2024,mobileaccount.t.d.7,"Mobile money account, poorest 40% (% age 15+)",9.59776216299337
+IND,India,2021,mobileaccount.t.d.7,"Mobile money account, poorest 40% (% age 15+)",3.34420133869604
+LMC,Lower middle income,2024,mobileaccount.t.d.7,"Mobile money account, poorest 40% (% age 15+)",13.7158968540953
+LMC,Lower middle income,2021,mobileaccount.t.d.7,"Mobile money account, poorest 40% (% age 15+)",8.01951249832418
+NPL,Nepal,2024,mobileaccount.t.d.7,"Mobile money account, poorest 40% (% age 15+)",6.04824084245299
+PAK,Pakistan,2024,mobileaccount.t.d.7,"Mobile money account, poorest 40% (% age 15+)",7.44452375948498
+SAS,South Asia,2024,mobileaccount.t.d.7,"Mobile money account, poorest 40% (% age 15+)",9.76498229374724
+SAS,South Asia,2021,mobileaccount.t.d.7,"Mobile money account, poorest 40% (% age 15+)",5.78518101287235
+WLD,World,2024,mobileaccount.t.d.7,"Mobile money account, poorest 40% (% age 15+)",10.1187528055901
+WLD,World,2021,mobileaccount.t.d.7,"Mobile money account, poorest 40% (% age 15+)",6.83181597594432
+BGD,Bangladesh,2024,mobileaccount.t.d.8,"Mobile money account, richest 60% (% age 15+)",23.6437843226905
+BGD,Bangladesh,2021,mobileaccount.t.d.8,"Mobile money account, richest 60% (% age 15+)",31.2963249503501
+BGD,Bangladesh,2017,mobileaccount.t.d.8,"Mobile money account, richest 60% (% age 15+)",25.6871434829037
+IND,India,2024,mobileaccount.t.d.8,"Mobile money account, richest 60% (% age 15+)",32.1073438014374
+IND,India,2021,mobileaccount.t.d.8,"Mobile money account, richest 60% (% age 15+)",15.1603780371189
+LMC,Lower middle income,2024,mobileaccount.t.d.8,"Mobile money account, richest 60% (% age 15+)",31.5369274787573
+LMC,Lower middle income,2021,mobileaccount.t.d.8,"Mobile money account, richest 60% (% age 15+)",17.5759508202858
+NPL,Nepal,2024,mobileaccount.t.d.8,"Mobile money account, richest 60% (% age 15+)",13.6035470932822
+PAK,Pakistan,2024,mobileaccount.t.d.8,"Mobile money account, richest 60% (% age 15+)",25.620393072919
+SAS,South Asia,2024,mobileaccount.t.d.8,"Mobile money account, richest 60% (% age 15+)",30.0037575800857
+SAS,South Asia,2021,mobileaccount.t.d.8,"Mobile money account, richest 60% (% age 15+)",15.3379573791417
+WLD,World,2024,mobileaccount.t.d.8,"Mobile money account, richest 60% (% age 15+)",19.8410294097346
+WLD,World,2021,mobileaccount.t.d.8,"Mobile money account, richest 60% (% age 15+)",12.9277850657927
+BGD,Bangladesh,2024,mobileaccount.t.d.9,"Mobile money account, rural (% age 15+)",21.9037020450184
+IND,India,2024,mobileaccount.t.d.9,"Mobile money account, rural (% age 15+)",19.0762135566788
+LMC,Lower middle income,2024,mobileaccount.t.d.9,"Mobile money account, rural (% age 15+)",21.8232216523258
+NPL,Nepal,2024,mobileaccount.t.d.9,"Mobile money account, rural (% age 15+)",7.96770342452125
+PAK,Pakistan,2024,mobileaccount.t.d.9,"Mobile money account, rural (% age 15+)",13.9849127340229
+SAS,South Asia,2024,mobileaccount.t.d.9,"Mobile money account, rural (% age 15+)",18.4624353563351
+WLD,World,2024,mobileaccount.t.d.9,"Mobile money account, rural (% age 15+)",16.4070665085885
+BGD,Bangladesh,2024,mobileaccount.t.d.10,"Mobile money account, urban (% age 15+)",19.3145909763007
+IND,India,2024,mobileaccount.t.d.10,"Mobile money account, urban (% age 15+)",31.8842566328078
+LMC,Lower middle income,2024,mobileaccount.t.d.10,"Mobile money account, urban (% age 15+)",28.712947316272
+NPL,Nepal,2024,mobileaccount.t.d.10,"Mobile money account, urban (% age 15+)",22.7826161024903
+PAK,Pakistan,2024,mobileaccount.t.d.10,"Mobile money account, urban (% age 15+)",22.3146543692933
+SAS,South Asia,2024,mobileaccount.t.d.10,"Mobile money account, urban (% age 15+)",28.450698496862
+WLD,World,2024,mobileaccount.t.d.10,"Mobile money account, urban (% age 15+)",16.6617129584422
+BGD,Bangladesh,2024,g20.any.1,"Made or received a digital payment, women (% age 15+)",23.3879768122957
+BGD,Bangladesh,2021,g20.any.1,"Made or received a digital payment, women (% age 15+)",33.5555156699028
+BGD,Bangladesh,2017,g20.any.1,"Made or received a digital payment, women (% age 15+)",21.208098071401
+IND,India,2024,g20.any.1,"Made or received a digital payment, women (% age 15+)",42.6669284561872
+IND,India,2021,g20.any.1,"Made or received a digital payment, women (% age 15+)",27.9806560674867
+IND,India,2017,g20.any.1,"Made or received a digital payment, women (% age 15+)",22.4423878025025
+IND,India,2014,g20.any.1,"Made or received a digital payment, women (% age 15+)",14.187060588062
+LKA,Sri Lanka,2024,g20.any.1,"Made or received a digital payment, women (% age 15+)",40.9848328880823
+LKA,Sri Lanka,2021,g20.any.1,"Made or received a digital payment, women (% age 15+)",47.5084719380697
+LKA,Sri Lanka,2017,g20.any.1,"Made or received a digital payment, women (% age 15+)",44.2021962106722
+LKA,Sri Lanka,2014,g20.any.1,"Made or received a digital payment, women (% age 15+)",23.5674303287609
+LMC,Lower middle income,2024,g20.any.1,"Made or received a digital payment, women (% age 15+)",41.8994948113111
+LMC,Lower middle income,2021,g20.any.1,"Made or received a digital payment, women (% age 15+)",32.5937556347778
+LMC,Lower middle income,2017,g20.any.1,"Made or received a digital payment, women (% age 15+)",26.4134524894926
+LMC,Lower middle income,2014,g20.any.1,"Made or received a digital payment, women (% age 15+)",18.7768268549863
+NPL,Nepal,2024,g20.any.1,"Made or received a digital payment, women (% age 15+)",21.7859279459881
+NPL,Nepal,2021,g20.any.1,"Made or received a digital payment, women (% age 15+)",22.9082608688375
+NPL,Nepal,2017,g20.any.1,"Made or received a digital payment, women (% age 15+)",13.1371797500625
+PAK,Pakistan,2024,g20.any.1,"Made or received a digital payment, women (% age 15+)",8.7797648516633
+PAK,Pakistan,2021,g20.any.1,"Made or received a digital payment, women (% age 15+)",11.3452192262087
+PAK,Pakistan,2017,g20.any.1,"Made or received a digital payment, women (% age 15+)",5.33768128652349
+SAS,South Asia,2024,g20.any.1,"Made or received a digital payment, women (% age 15+)",36.8204635485365
+SAS,South Asia,2021,g20.any.1,"Made or received a digital payment, women (% age 15+)",26.4696763431044
+SAS,South Asia,2017,g20.any.1,"Made or received a digital payment, women (% age 15+)",20.4274478719424
+SAS,South Asia,2014,g20.any.1,"Made or received a digital payment, women (% age 15+)",12.0530829936076
+BGD,Bangladesh,2024,g20.any.2,"Made or received a digital payment, men (% age 15+)",44.8142582694193
+BGD,Bangladesh,2021,g20.any.2,"Made or received a digital payment, men (% age 15+)",57.8582309470832
+BGD,Bangladesh,2017,g20.any.2,"Made or received a digital payment, men (% age 15+)",47.3119779033913
+IND,India,2024,g20.any.2,"Made or received a digital payment, men (% age 15+)",54.1495895994195
+IND,India,2021,g20.any.2,"Made or received a digital payment, men (% age 15+)",41.4176314125976
+IND,India,2017,g20.any.2,"Made or received a digital payment, men (% age 15+)",34.7458039504588
+IND,India,2014,g20.any.2,"Made or received a digital payment, men (% age 15+)",29.9830683501659
+LKA,Sri Lanka,2024,g20.any.2,"Made or received a digital payment, men (% age 15+)",54.3846713440985
+LKA,Sri Lanka,2021,g20.any.2,"Made or received a digital payment, men (% age 15+)",63.2112974349859
+LKA,Sri Lanka,2017,g20.any.2,"Made or received a digital payment, men (% age 15+)",50.6633279422001
+LKA,Sri Lanka,2014,g20.any.2,"Made or received a digital payment, men (% age 15+)",27.108899503905
+LMC,Lower middle income,2024,g20.any.2,"Made or received a digital payment, men (% age 15+)",52.790054216101
+LMC,Lower middle income,2021,g20.any.2,"Made or received a digital payment, men (% age 15+)",44.1907295605792
+LMC,Lower middle income,2017,g20.any.2,"Made or received a digital payment, men (% age 15+)",36.9889733904994
+LMC,Lower middle income,2014,g20.any.2,"Made or received a digital payment, men (% age 15+)",28.9711461185264
+NPL,Nepal,2024,g20.any.2,"Made or received a digital payment, men (% age 15+)",35.0243912559265
+NPL,Nepal,2021,g20.any.2,"Made or received a digital payment, men (% age 15+)",34.9501757726474
+NPL,Nepal,2017,g20.any.2,"Made or received a digital payment, men (% age 15+)",20.1544797787181
+PAK,Pakistan,2024,g20.any.2,"Made or received a digital payment, men (% age 15+)",40.1055236113092
+PAK,Pakistan,2021,g20.any.2,"Made or received a digital payment, men (% age 15+)",23.6450677246096
+PAK,Pakistan,2017,g20.any.2,"Made or received a digital payment, men (% age 15+)",29.2181267667691
+SAS,South Asia,2024,g20.any.2,"Made or received a digital payment, men (% age 15+)",51.4911965788928
+SAS,South Asia,2021,g20.any.2,"Made or received a digital payment, men (% age 15+)",40.5615950198211
+SAS,South Asia,2017,g20.any.2,"Made or received a digital payment, men (% age 15+)",34.9696251087068
+SAS,South Asia,2014,g20.any.2,"Made or received a digital payment, men (% age 15+)",26.0649443482083
+BGD,Bangladesh,2024,g20.any.7,"Made or received a digital payment, poorest 40% (% age 15+)",26.9829946526378
+BGD,Bangladesh,2021,g20.any.7,"Made or received a digital payment, poorest 40% (% age 15+)",41.3419688561325
+BGD,Bangladesh,2017,g20.any.7,"Made or received a digital payment, poorest 40% (% age 15+)",26.3100310080033
+IND,India,2024,g20.any.7,"Made or received a digital payment, poorest 40% (% age 15+)",36.4176961790248
+IND,India,2021,g20.any.7,"Made or received a digital payment, poorest 40% (% age 15+)",26.0011136479608
+IND,India,2017,g20.any.7,"Made or received a digital payment, poorest 40% (% age 15+)",19.7864954031549
+IND,India,2014,g20.any.7,"Made or received a digital payment, poorest 40% (% age 15+)",11.9940125265588
+LKA,Sri Lanka,2024,g20.any.7,"Made or received a digital payment, poorest 40% (% age 15+)",41.756236464424
+LKA,Sri Lanka,2021,g20.any.7,"Made or received a digital payment, poorest 40% (% age 15+)",48.7977584803796
+LKA,Sri Lanka,2017,g20.any.7,"Made or received a digital payment, poorest 40% (% age 15+)",43.1291192741486
+LKA,Sri Lanka,2014,g20.any.7,"Made or received a digital payment, poorest 40% (% age 15+)",17.0914823575178
+LMC,Lower middle income,2024,g20.any.7,"Made or received a digital payment, poorest 40% (% age 15+)",36.0318469376089
+LMC,Lower middle income,2021,g20.any.7,"Made or received a digital payment, poorest 40% (% age 15+)",29.9571038413757
+LMC,Lower middle income,2017,g20.any.7,"Made or received a digital payment, poorest 40% (% age 15+)",22.6134235698411
+LMC,Lower middle income,2014,g20.any.7,"Made or received a digital payment, poorest 40% (% age 15+)",15.0660351231076
+NPL,Nepal,2024,g20.any.7,"Made or received a digital payment, poorest 40% (% age 15+)",21.6547549657231
+NPL,Nepal,2021,g20.any.7,"Made or received a digital payment, poorest 40% (% age 15+)",20.9110570319884
+NPL,Nepal,2017,g20.any.7,"Made or received a digital payment, poorest 40% (% age 15+)",10.9147641890453
+PAK,Pakistan,2024,g20.any.7,"Made or received a digital payment, poorest 40% (% age 15+)",12.5059448135694
+PAK,Pakistan,2021,g20.any.7,"Made or received a digital payment, poorest 40% (% age 15+)",15.1159314115765
+PAK,Pakistan,2017,g20.any.7,"Made or received a digital payment, poorest 40% (% age 15+)",11.1135760927828
+SAS,South Asia,2024,g20.any.7,"Made or received a digital payment, poorest 40% (% age 15+)",32.7751512098644
+SAS,South Asia,2021,g20.any.7,"Made or received a digital payment, poorest 40% (% age 15+)",26.0281453545055
+SAS,South Asia,2017,g20.any.7,"Made or received a digital payment, poorest 40% (% age 15+)",19.4725536192932
+SAS,South Asia,2014,g20.any.7,"Made or received a digital payment, poorest 40% (% age 15+)",10.6995336077292
+BGD,Bangladesh,2024,g20.any.8,"Made or received a digital payment, richest 60% (% age 15+)",38.3627448787674
+BGD,Bangladesh,2021,g20.any.8,"Made or received a digital payment, richest 60% (% age 15+)",47.8777588929978
+BGD,Bangladesh,2017,g20.any.8,"Made or received a digital payment, richest 60% (% age 15+)",39.3016225818733
+IND,India,2024,g20.any.8,"Made or received a digital payment, richest 60% (% age 15+)",56.4889055977267
+IND,India,2021,g20.any.8,"Made or received a digital payment, richest 60% (% age 15+)",40.8733488915301
+IND,India,2017,g20.any.8,"Made or received a digital payment, richest 60% (% age 15+)",34.6253141670996
+IND,India,2014,g20.any.8,"Made or received a digital payment, richest 60% (% age 15+)",29.0597221198979
+LKA,Sri Lanka,2024,g20.any.8,"Made or received a digital payment, richest 60% (% age 15+)",50.9337228782404
+LKA,Sri Lanka,2021,g20.any.8,"Made or received a digital payment, richest 60% (% age 15+)",59.2001105438475
+LKA,Sri Lanka,2017,g20.any.8,"Made or received a digital payment, richest 60% (% age 15+)",49.8352064390513
+LKA,Sri Lanka,2014,g20.any.8,"Made or received a digital payment, richest 60% (% age 15+)",30.6618505958401
+LMC,Lower middle income,2024,g20.any.8,"Made or received a digital payment, richest 60% (% age 15+)",54.832766905854
+LMC,Lower middle income,2021,g20.any.8,"Made or received a digital payment, richest 60% (% age 15+)",44.0540110602213
+LMC,Lower middle income,2017,g20.any.8,"Made or received a digital payment, richest 60% (% age 15+)",37.7481134626687
+LMC,Lower middle income,2014,g20.any.8,"Made or received a digital payment, richest 60% (% age 15+)",29.7646939405039
+NPL,Nepal,2024,g20.any.8,"Made or received a digital payment, richest 60% (% age 15+)",32.3434250692402
+NPL,Nepal,2021,g20.any.8,"Made or received a digital payment, richest 60% (% age 15+)",33.6690973300203
+NPL,Nepal,2017,g20.any.8,"Made or received a digital payment, richest 60% (% age 15+)",19.8781600730468
+PAK,Pakistan,2024,g20.any.8,"Made or received a digital payment, richest 60% (% age 15+)",32.7178766193714
+PAK,Pakistan,2021,g20.any.8,"Made or received a digital payment, richest 60% (% age 15+)",19.2841278125741
+PAK,Pakistan,2017,g20.any.8,"Made or received a digital payment, richest 60% (% age 15+)",22.0634708593854
+SAS,South Asia,2024,g20.any.8,"Made or received a digital payment, richest 60% (% age 15+)",51.7757184908894
+SAS,South Asia,2021,g20.any.8,"Made or received a digital payment, richest 60% (% age 15+)",38.7746655047793
+SAS,South Asia,2017,g20.any.8,"Made or received a digital payment, richest 60% (% age 15+)",33.3264744678595
+SAS,South Asia,2014,g20.any.8,"Made or received a digital payment, richest 60% (% age 15+)",24.8169381551773

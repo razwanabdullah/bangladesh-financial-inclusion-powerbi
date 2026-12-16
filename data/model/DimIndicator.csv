@@ -1,0 +1,49 @@
+IndicatorID,IndicatorName,BaseIndicatorID,Theme,ShortLabel,LabelSort,SegmentType,Segment,SegmentSort,IndicatorSort
+account.t.d,Account (% age 15+),account.t.d,1 Access,Any account,1,All adults,All adults,0,100
+account.t.d.1,"Account, women (% age 15+)",account.t.d,1 Access,Any account,1,Gender,Women,1,101
+account.t.d.2,"Account, men (% age 15+)",account.t.d,1 Access,Any account,1,Gender,Men,2,102
+account.t.d.3,"Account, young (% ages 15-24)",account.t.d,1 Access,Any account,1,Age,Young (15-24),3,103
+account.t.d.4,"Account, older (% age 25+)",account.t.d,1 Access,Any account,1,Age,Older (25+),4,104
+account.t.d.7,"Account, poorest 40% (% age 15+)",account.t.d,1 Access,Any account,1,Income,Poorest 40%,7,107
+account.t.d.8,"Account, richest 60% (% age 15+)",account.t.d,1 Access,Any account,1,Income,Richest 60%,8,108
+account.t.d.9,"Account, rural (% age 15+)",account.t.d,1 Access,Any account,1,Location,Rural,9,109
+account.t.d.10,"Account, urban (% age 15+)",account.t.d,1 Access,Any account,1,Location,Urban,10,110
+fiaccount.t.d,Bank or similar financial institution account (% age 15+),fiaccount.t.d,1 Access,Bank or FI account,2,All adults,All adults,0,200
+mobileaccount.t.d,Mobile money account (% age 15+),mobileaccount.t.d,1 Access,Mobile money account,3,All adults,All adults,0,300
+mobileaccount.t.d.1,"Mobile money account, women (% age 15+)",mobileaccount.t.d,1 Access,Mobile money account,3,Gender,Women,1,301
+mobileaccount.t.d.2,"Mobile money account, men (% age 15+)",mobileaccount.t.d,1 Access,Mobile money account,3,Gender,Men,2,302
+mobileaccount.t.d.7,"Mobile money account, poorest 40% (% age 15+)",mobileaccount.t.d,1 Access,Mobile money account,3,Income,Poorest 40%,7,307
+mobileaccount.t.d.8,"Mobile money account, richest 60% (% age 15+)",mobileaccount.t.d,1 Access,Mobile money account,3,Income,Richest 60%,8,308
+mobileaccount.t.d.9,"Mobile money account, rural (% age 15+)",mobileaccount.t.d,1 Access,Mobile money account,3,Location,Rural,9,309
+mobileaccount.t.d.10,"Mobile money account, urban (% age 15+)",mobileaccount.t.d,1 Access,Mobile money account,3,Location,Urban,10,310
+fin2.t.d,Owns a debit card (% age 15+),fin2.t.d,1 Access,Owns a debit card,4,All adults,All adults,0,400
+inactive.t.d,Has an inactive account (% age 15+),inactive.t.d,1 Access,Inactive account,5,All adults,All adults,0,500
+con1,Own a mobile phone (% age 15+),con1,1 Access,Owns a mobile phone,6,All adults,All adults,0,600
+internet,Used the internet in the past three months (% age 15+),internet,1 Access,Used the internet (3 months),7,All adults,All adults,0,700
+g20.any,Made or received a digital payment (% age 15+),g20.any,2 Digital payments,Made or received a digital payment,10,All adults,All adults,0,1000
+g20.any.1,"Made or received a digital payment, women (% age 15+)",g20.any,2 Digital payments,Made or received a digital payment,10,Gender,Women,1,1001
+g20.any.2,"Made or received a digital payment, men (% age 15+)",g20.any,2 Digital payments,Made or received a digital payment,10,Gender,Men,2,1002
+g20.any.7,"Made or received a digital payment, poorest 40% (% age 15+)",g20.any,2 Digital payments,Made or received a digital payment,10,Income,Poorest 40%,7,1007
+g20.any.8,"Made or received a digital payment, richest 60% (% age 15+)",g20.any,2 Digital payments,Made or received a digital payment,10,Income,Richest 60%,8,1008
+g20.made,Made a digital payment (% age 15+),g20.made,2 Digital payments,Made a digital payment,11,All adults,All adults,0,1100
+g20.received,Received digital payments (% age 15+),g20.received,2 Digital payments,Received a digital payment,12,All adults,All adults,0,1200
+merchant.pay,Made a digital merchant payment (% age 15+),merchant.pay,2 Digital payments,Digital merchant payment,13,All adults,All adults,0,1300
+fin26a,Used a mobile phone or the internet to pay bills (% age 15+),fin26a,2 Digital payments,Paid bills by phone or internet,14,All adults,All adults,0,1400
+fin9b,Used a mobile phone or the internet to check account balance (% age 15+),fin9b,2 Digital payments,Checked balance by phone or internet,15,All adults,All adults,0,1500
+fing2p,Received government payments (% age 15+),fing2p,2 Digital payments,Received government payments,16,All adults,All adults,0,1600
+fing2p.mob,Received government payments: through a mobile phone (% age 15+),fing2p.mob,2 Digital payments,Government payments by mobile,17,All adults,All adults,0,1700
+save.any.t.d,Saved any money (% age 15+),save.any.t.d,3 Savings and credit,Saved any money,20,All adults,All adults,0,2000
+fin17a,Saved at a bank or similar financial institution (% age 15+),fin17a,3 Savings and credit,Saved at a bank or FI,21,All adults,All adults,0,2100
+fin17b,Saved money using a mobile money account (% age 15+),fin17b,3 Savings and credit,Saved with mobile money,22,All adults,All adults,0,2200
+borrow.any.t.d,Borrowed any money (% age 15+),borrow.any.t.d,3 Savings and credit,Borrowed any money,23,All adults,All adults,0,2300
+fin20,Applied for a loan using a mobile phone (% age 15+),fin20,3 Savings and credit,Applied for a loan by phone,24,All adults,All adults,0,2400
+fin21,Received loan using a mobile phone (% age 15+),fin21,3 Savings and credit,Received a loan by phone,25,All adults,All adults,0,2500
+fin11a,No account because bank or similar financial institutions are too far away (% age 15+),fin11a,4 Barriers: no account,Bank too far away,30,All adults,All adults,0,3000
+fin11b,No account because financial services are too expensive (% age 15+),fin11b,4 Barriers: no account,Too expensive,31,All adults,All adults,0,3100
+fin11c,No account because of a lack of necessary documentation (% age 15+),fin11c,4 Barriers: no account,Lack of documents,32,All adults,All adults,0,3200
+fin11d,No account because of insufficient funds (% age 15+),fin11d,4 Barriers: no account,Not enough money,33,All adults,All adults,0,3300
+fin11f,No account because of a lack of trust in bank or similar financial institutions (% age 15+),fin11f,4 Barriers: no account,Lack of trust,34,All adults,All adults,0,3400
+fin14a,Reason for not having a mobile money account: mobile money agents are too far away (% age 15+),fin14a,5 Barriers: no mobile money,Agents too far away,40,All adults,All adults,0,4000
+fin14b,Reason for not having a mobile money account: available mobile money products are too expensive (% age 15+),fin14b,5 Barriers: no mobile money,Mobile money too expensive,41,All adults,All adults,0,4100
+fin14c,Reason for not having a mobile money account: don't have the necessary documentation (% age 15+),fin14c,5 Barriers: no mobile money,No documents for mobile money,42,All adults,All adults,0,4200
+fin14d,Reason for not having a mobile money account: don't have enough money to use a mobile money account (% age 15+),fin14d,5 Barriers: no mobile money,Not enough money for mobile money,43,All adults,All adults,0,4300

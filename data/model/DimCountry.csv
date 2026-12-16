@@ -1,0 +1,9 @@
+CountryCode,CountryName,GeoType,IsBangladesh,CountrySort
+BGD,Bangladesh,Country,Yes,1
+IND,India,Country,No,2
+PAK,Pakistan,Country,No,3
+NPL,Nepal,Country,No,4
+LKA,Sri Lanka,Country,No,5
+SAS,South Asia,Benchmark,No,6
+LMC,Lower middle income,Benchmark,No,7
+WLD,World,Benchmark,No,8
