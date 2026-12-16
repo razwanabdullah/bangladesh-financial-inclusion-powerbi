@@ -14,13 +14,20 @@ It's built the way a product team would use it: each page answers one question, 
 | **Measures** | 32 DAX measures: inclusion gaps, change between survey waves, gap to South Asia, rank, dynamic titles |
 | **Pages** | Overview, mobile money and payments, who is left out, savings and credit, product takeaways |
 
-![Account ownership, Bangladesh vs benchmarks](screenshots/preview-account-trend.png)
+![Overview page of the Power BI report](screenshots/powerbi-overview.png)
 
-*Preview charts made with Python from the project data. Screenshots of the Power BI report will replace them.*
+*The Overview page in Power BI Desktop: headline figures for Bangladesh in 2024, account ownership since 2011 against South Asia, lower middle income countries and the world, and the 2024 country comparison.*
+
+<details>
+<summary>More charts from the data (previews made with Python, not Power BI screenshots)</summary>
+
+![Account ownership, Bangladesh vs benchmarks](screenshots/preview-account-trend.png)
 
 | | |
 |---|---|
 | ![Phone vs account](screenshots/preview-phone-vs-account.png) | ![Gender gap](screenshots/preview-gender-gap.png) |
+
+</details>
 
 ## Key findings (2024 survey, adults age 15+)
 
