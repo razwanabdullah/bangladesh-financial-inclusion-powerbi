@@ -18,16 +18,23 @@ It's built the way a product team would use it: each page answers one question, 
 
 *The Overview page in Power BI Desktop: headline figures for Bangladesh in 2024, account ownership since 2011 against South Asia, lower middle income countries and the world, and the 2024 country comparison.*
 
-<details>
-<summary>More charts from the data (previews made with Python, not Power BI screenshots)</summary>
+### The other four pages
 
-![Account ownership, Bangladesh vs benchmarks](screenshots/preview-account-trend.png)
+![Mobile money page](screenshots/powerbi-mobile-money.png)
 
-| | |
-|---|---|
-| ![Phone vs account](screenshots/preview-phone-vs-account.png) | ![Gender gap](screenshots/preview-gender-gap.png) |
+*Mobile money: Bangladesh fell to 20.8% of adults in 2024 (down 8.2 points), as South Asia caught up. Cards for mobile money, digital payments and merchant payments; the trend against South Asia, lower middle income countries and the world; and the 2024 country ranking, where India now leads.*
 
-</details>
+![Who is left out page](screenshots/powerbi-who-is-left-out.png)
+
+*Who is left out: 33.3% of women and 53.5% of men have an account, a 20.2-point gender gap, with a 12.6-point gap between richer and poorer adults. Only Pakistan has a wider gender gap in South Asia.*
+
+![Savings and credit page](screenshots/powerbi-savings-credit.png)
+
+*Savings and credit: 70.3% of adults borrowed in the past year, but only 20.4% saved and 1.7% got a loan through their phone. Bangladesh has the lowest saving rate of the five South Asian countries.*
+
+![Findings page](screenshots/powerbi-findings.png)
+
+*Findings: five takeaways for a product team, with sources and method.*
 
 ## Key findings (2024 survey, adults age 15+)
 
@@ -43,11 +50,13 @@ The survey records what changed, not why. The report doesn't attribute causes.
 
 ## Pages
 
-1. **Overview:** headline KPIs, account ownership over time against South Asia, lower middle income and the world, and a 2024 country ranking.
-2. **Mobile money and digital payments:** mobile money trend by country and the 2024 payment mix.
-3. **Who is left out:** gender, income, age and rural/urban gaps.
-4. **Savings, credit and barriers:** how people save and borrow, and why the unbanked say they have no account.
-5. **What this means for a product team:** findings and method notes.
+Each analysis page has four KPI cards for Bangladesh in 2024, a trend line against South Asia, lower middle income countries and the world, and a 2024 bar chart of the five South Asian countries with Bangladesh highlighted.
+
+1. **Overview:** account ownership, mobile money, digital payments and phone ownership.
+2. **Mobile money:** mobile money, change since 2021, digital payments and merchant payments.
+3. **Who is left out:** account ownership for women and men, and the gender and income gaps.
+4. **Savings and credit:** saving, borrowing, phone loans and the gap between phone and account ownership.
+5. **Findings:** five takeaways for a product team, with sources and method.
 
 ## Data model
 
