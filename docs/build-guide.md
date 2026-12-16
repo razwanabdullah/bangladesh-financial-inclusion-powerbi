@@ -51,17 +51,16 @@ Hide the key and sort columns from report view (right-click > Hide in report vie
 
 ## 5. Build the pages (1 to 2 hours)
 
-Follow `docs/report-layout.md` page by page. Tips:
-- Put the Year and Country slicers on page 1, then copy and paste them onto the other pages and choose **Sync** so they stay in step.
+Follow `docs/report-layout.md` page by page. Build page 1 first, then duplicate it (right-click the page tab > **Duplicate page**) and swap the measures, so every page keeps the same layout. Tips:
 - For the Bangladesh-blue bars: select the bar chart > **Format > Bars > Colors > fx > Format style: Field value > `Bar Colour`**.
 - Give every visual a title that states the finding, not the field. "Account ownership fell to 43% in 2024" works better than "Account % by Year".
 
 ## 6. Publish (15 min)
 
 1. Save the `.pbix`.
-2. **File > Export > Export to PDF** for a static copy, and take a screenshot of each page (Win + Shift + S). Save them as `screenshots/page1-overview.png` and so on, for the README.
-3. Optional: **Publish** to the Power BI Service. This needs a work or school account, so don't use your Prime Bank account for a personal project. A Waikato student account may work from July 2027. Until then, the PDF, screenshots and the `.pbix` on GitHub are enough.
-4. Record a 30 to 45 second screen clip clicking through the slicers (Win + Alt + R with Xbox Game Bar, or Clipchamp). That clip is for LinkedIn and Facebook.
+2. **File > Export > Export to PDF** for a static copy, and take a screenshot of each page (Win + Shift + S). Save them in `screenshots/` with the page name, for example `powerbi-overview.png`, for the README.
+3. Optional: **Publish** to the Power BI Service. This needs a work or school account, so don't use an employer's account for a personal project. The PDF, screenshots and the `.pbix` on GitHub are enough on their own.
+4. Record a 30 to 45 second screen clip clicking through the pages (Win + Alt + R with Xbox Game Bar, or Clipchamp). That clip is for LinkedIn and Facebook.
 
 ## 7. Push to GitHub
 

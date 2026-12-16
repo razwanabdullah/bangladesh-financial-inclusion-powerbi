@@ -1,68 +1,62 @@
 # Report layout: Bangladesh Financial Inclusion Dashboard
 
-Canvas: 16:9 (1280 × 720). Theme: `theme/findex-theme.json`.
-Every page has the same top strip: page title on the left, and slicers for **Year** and **Country** on the right in one row.
+This is the layout of the five pages as built. Screenshots of each page are in `screenshots/`.
 
-Bangladesh is always the first series and always blue (#257DE0). In bar charts, colour Bangladesh blue and every other bar grey with the `Bar Colour` measure. Turn on data labels on line ends, because three of the theme colours are light on a white background.
+## The pattern on every analysis page
 
----
+Pages 1 to 4 share one layout:
 
-## Page 1. Overview: "The phone is there, the account isn't"
-
-**Question it answers:** how included is Bangladesh today, and is it moving forward?
-
-| Visual | Fields | Notes |
+| Area | Visual | Notes |
 |---|---|---|
-| 4 KPI cards (top row) | `Account %`, `Mobile Money %`, `Digital Payment %`, `Owns Phone %` | Filter the page to Bangladesh and 2024. Under the first card, a small card with `Change Label`. |
-| Line chart (left, large) | X: `DimYear[Year]`; Y: `Account %`; Legend: `DimCountry[CountryName]` | Filter to Bangladesh, South Asia, Lower middle income, World. Markers on, data labels on the last point only. |
-| Bar chart (right) | Y: `DimCountry[CountryName]`; X: `Account %` | Filter Year = 2024, GeoType = Country. Sort descending. Bar colour from `Bar Colour`. |
-| Text box (bottom) | Dynamic title `Overview Title` in a card | One line: what changed since 2021. |
+| Top row, left | 4 KPI cards | Bangladesh, 2024. Filter the cards to CountryName = Bangladesh and Year = 2024. |
+| Top right | Text box | The page title, written as the finding (for example "Who is left out: women in Bangladesh trail men by 20 points on accounts"). |
+| Left, large | Line chart | X: `DimYear[Year]`; Y: the page's main measure; Legend: `DimCountry[CountryName]`. Filter to Bangladesh, South Asia, Lower middle income and World. |
+| Right, below the title | Bar chart | Y: `DimCountry[CountryName]`; X: the page's main measure. Filter Year = 2024 and GeoType = Country, so it shows the five South Asian countries. Sort descending. Bangladesh is the darker bar, set with `Bar Colour`. |
 
-## Page 2. Mobile money and digital payments
+The line charts start in 2011 for account measures and in 2014 for mobile money and saving, because the survey has no earlier data for those.
 
-**Question it answers:** how much of the inclusion runs on mobile money, and is it turning into everyday payments?
+## Page 1. Overview
 
-| Visual | Fields | Notes |
-|---|---|---|
-| Line chart | X: Year; Y: `Mobile Money %`; Legend: CountryName | Countries only. Bangladesh led South Asia in 2017 and 2021; show how 2024 compares. |
-| Clustered bar | Y: `DimIndicator[ShortLabel]`; X: `Value %`; Legend: CountryName | Filter Theme = "2 Digital payments", Segment = "All adults", Year = 2024, Country = Bangladesh + South Asia. |
-| 2 cards | `Merchant Payment %`, `Mobile Money Change (pts)` | Bangladesh, 2024. |
+| Visual | Fields |
+|---|---|
+| KPI cards | `Account %`, `Mobile Money %`, `Digital Payment %`, `Owns Phone %` |
+| Line chart | `Account %` |
+| Bar chart | `Account %` |
+
+## Page 2. Mobile money
+
+Title: "Mobile money: Bangladesh fell to 20.8% in 2024, as South Asia caught up"
+
+| Visual | Fields |
+|---|---|
+| KPI cards | `Mobile Money Change (pts)`, `Mobile Money %`, `Digital Payment %`, `Merchant Payment %` |
+| Line chart | `Mobile Money %` |
+| Bar chart | `Mobile Money %` |
 
 ## Page 3. Who is left out
 
-**Question it answers:** which groups are furthest from an account, and are the gaps closing?
+Title: "Who is left out: women in Bangladesh trail men by 20 points on accounts"
 
-| Visual | Fields | Notes |
-|---|---|---|
-| Clustered column | X: Year; Y: `Account % Women`, `Account % Men` | Bangladesh. Two series only, so a legend plus labels. |
-| Line chart | X: Year; Y: `Gender Gap Account (pts)`; Legend: CountryName | Countries only. Zero line on. |
-| Matrix | Rows: `DimIndicator[Segment]`; Columns: `DimCountry[CountryName]`; Values: `Value %` | Filter ShortLabel = "Any account", Year = 2024. Sort rows by SegmentSort. Conditional formatting: background colour scale, one hue light to dark. |
-| 2 cards | `Income Gap Account (pts)`, `Gender Gap Digital Payment (pts)` | Bangladesh, 2024. |
+| Visual | Fields |
+|---|---|
+| KPI cards | `Account % Women`, `Account % Men`, `Gender Gap Account (pts)`, `Income Gap Account (pts)` |
+| Line chart | `Gender Gap Account (pts)` |
+| Bar chart | `Gender Gap Account (pts)` |
 
-## Page 4. Savings, credit and barriers
+## Page 4. Savings and credit
 
-**Question it answers:** how do people save and borrow, and what stops the unbanked from opening an account?
+Title: "Savings and credit: 70% borrowed, but only 20% saved and under 2% got a phone loan"
 
-| Visual | Fields | Notes |
-|---|---|---|
-| Clustered bar | Y: ShortLabel; X: `Value %`; Legend: CountryName | Theme = "3 Savings and credit", Segment = "All adults", Year = 2024, Bangladesh + South Asia. |
-| Bar chart | Y: ShortLabel; X: `Value %` | Theme = "4 Barriers: no account", Bangladesh, 2024. Sort descending. Title: "Why adults without an account say they don't have one". |
-| Bar chart | Y: ShortLabel; X: `Value %`; Legend: CountryName | Theme = "5 Barriers: no mobile money", 2024. Only Bangladesh and Pakistan have this data. |
-| Card | `Phone To Account Gap (pts)` | Bangladesh, 2024. Label: "adults with a phone but no account (pts)". |
+| Visual | Fields |
+|---|---|
+| KPI cards | `Saved %`, `Borrowed %`, `Mobile Loan %`, `Phone To Account Gap (pts)` |
+| Line chart | `Saved %`. This chart has no World line, because the data has no world figure for saving. |
+| Bar chart | `Saved %` |
 
-## Page 5. What this means for a product team
+## Page 5. Findings
 
-A text page, no charts. Three or four short findings, each with the number behind it, then a "Sources and method" box:
+A text page with no charts: the heading "What this means for a product team", five numbered findings, each with the number behind it, and a "Sources and method" note:
 
-- Source: World Bank Global Findex Database (2025 edition, 2024 survey), licensed CC BY 4.0.
+- Source: World Bank Global Findex Database 2025 (2024 survey), licensed CC BY 4.0.
 - Figures are survey estimates for adults age 15+. Surveys ran in 2011, 2014, 2017, 2021 and 2024, so change is measured between survey waves.
-- Barrier questions are asked of adults without an account, but the indicators are expressed as a share of all adults, so they don't add up to 100%.
 - No bank or employer data is used.
-
----
-
-## Interactions
-
-- Edit interactions so the Year slicer doesn't filter the line charts (they always show all years).
-- Tooltips: add `Change Label` and `Gap To South Asia (pts)` to the line chart tooltips.
-- Optional: a bookmark button on Page 3 that switches between gender and income views.

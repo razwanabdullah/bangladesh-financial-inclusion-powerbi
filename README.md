@@ -50,7 +50,7 @@ The survey records what changed, not why. The report doesn't attribute causes.
 
 ## Pages
 
-Each analysis page has four KPI cards for Bangladesh in 2024, a trend line against South Asia, lower middle income countries and the world, and a 2024 bar chart of the five South Asian countries with Bangladesh highlighted.
+Each analysis page has four KPI cards for Bangladesh in 2024, a trend line against South Asia, lower middle income countries and the world, and a 2024 bar chart of the five South Asian countries with Bangladesh highlighted. The savings page has no world line, because the data has no world figure for saving.
 
 1. **Overview:** account ownership, mobile money, digital payments and phone ownership.
 2. **Mobile money:** mobile money, change since 2021, digital payments and merchant payments.
