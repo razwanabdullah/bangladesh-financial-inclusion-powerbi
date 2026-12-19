@@ -1,0 +1,269 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bangladesh financial inclusion dashboard (web version) · Razwan Abdullah</title>
+<meta name="description" content="Interactive web version of the Bangladesh Financial Inclusion Power BI report: accounts, mobile money, gender and income gaps, savings and credit, from the World Bank Global Findex 2025.">
+<meta property="og:title" content="Bangladesh financial inclusion dashboard"><meta property="og:image" content="https://razwanabdullah.github.io/projects/findex-overview.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Source+Serif+4:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{--font-anthropic-sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--font-anthropic-serif:"Source Serif 4",Georgia,serif;
+--color-fg:#191919;--color-fg-muted:#5f6368;--color-bg:#ffffff;--color-panel:#ffffff;--color-border-line:#e6e8eb;--color-ok:#0a8a4a;--color-warn:#b26b00;--color-bad:#c62828;
+--cds-font-size-caption:12px;--cds-font-size-body:14px;--cds-font-size-heading:19px;--cds-font-size-title:30px;--cds-font-weight-medium:600;
+--cds-gap-xs:4px;--cds-gap-sm:8px;--cds-gap-md:14px;--cds-gap-lg:22px;--cds-gap-xl:32px;--cds-pad-md:12px;--cds-pad-lg:18px;--cds-pad-xl:28px;--cds-radius:12px;
+--cds-chart-muted:#9aa4b2;--cds-chart-grid:#eef0f3;--cds-chart-axis:#c9ced6;--cds-chart-reference:#7a828e;--cds-text-secondary:#5f6368;
+--cds-surface-popover:#ffffff;--cds-border:#dfe2e6;--cds-shadow-popover:0 6px 24px rgba(0,0,0,.12);}
+@media (prefers-color-scheme:dark){:root{--color-fg:#ececec;--color-fg-muted:#a6abb3;--color-bg:#111317;--color-panel:#181b20;--color-border-line:#2a2f37;--cds-chart-grid:#23272e;--cds-chart-axis:#3a404a;--cds-text-secondary:#a6abb3;--cds-surface-popover:#1f2329;--cds-border:#333943;--color-ok:#3ccf87;--color-bad:#ff6b6b;--color-warn:#f2a600}}
+html,body{margin:0;background:var(--color-bg)}
+html,body{margin:0;background:var(--color-bg)}
+#dash-root{max-width:1180px;margin:0 auto;padding:24px 20px 48px}
+</style>
+<style>
+.bd-wrap{display:flex;flex-direction:column;gap:var(--cds-gap-lg);font-family:var(--font-anthropic-sans);color:var(--color-fg)}
+.bd-hero{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-xl);position:relative;overflow:hidden}
+.bd-hero::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:var(--cds-chart-muted);opacity:.18;pointer-events:none}
+.bd-title{font-family:var(--font-anthropic-serif);font-weight:400;font-size:calc(var(--cds-font-size-title) * 1.25);line-height:1.15;margin:var(--cds-gap-xs) 0 0;max-width:22em}
+.bd-lead{margin:var(--cds-gap-md) 0 0;max-width:58em;line-height:1.5}
+.bd-note{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);margin:var(--cds-gap-xs) 0 0;line-height:1.45}
+.bd-kicker{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);text-transform:uppercase;letter-spacing:.08em;margin:0}
+.bd-tabs{display:flex;gap:4px;overflow-x:auto;border-bottom:1px solid var(--color-border-line);scrollbar-width:none;position:sticky;top:0;z-index:3;background:var(--color-bg)}
+.bd-tab{appearance:none;border:0;background:none;color:var(--color-fg-muted);font:inherit;font-size:var(--cds-font-size-body);padding:10px 12px;border-bottom:2px solid transparent;cursor:pointer;white-space:nowrap}
+.bd-tab:hover{color:var(--color-fg)}
+.bd-tab[aria-selected="true"]{color:var(--color-fg);border-bottom-color:var(--color-fg);font-weight:var(--cds-font-weight-medium)}
+.bd-tab:focus-visible,.bd-btn:focus-visible,.bd-leg:focus-visible{outline:2px solid var(--color-fg);outline-offset:2px;border-radius:4px}
+.bd-section{display:flex;flex-direction:column;gap:var(--cds-gap-md)}
+.bd-section[hidden]{display:none}
+.bd-h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0;line-height:1.3;max-width:40em}
+.bd-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:var(--cds-gap-md)}
+.bd-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);min-width:0}
+.bd-kpi{transition:transform .2s}
+@media (prefers-reduced-motion:no-preference){.bd-kpi:hover{transform:translateY(-2px)}}
+.bd-kpi-label{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:0}
+.bd-kpi-value{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);font-variant-numeric:tabular-nums;margin:var(--cds-gap-xs) 0;display:block;min-height:1.2em}
+.bd-kpi-sub{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:0}
+.bd-good{color:var(--color-ok)} .bd-bad{color:var(--color-bad)} .bd-warn{color:var(--color-warn)}
+.bd-charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:var(--cds-gap-md)}
+.bd-head{display:flex;justify-content:space-between;align-items:flex-start;gap:var(--cds-gap-sm);flex-wrap:wrap}
+.bd-chart-title{font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium);margin:0}
+.bd-chart{position:relative;min-height:250px;margin-top:var(--cds-gap-sm)}
+.bd-chart svg{display:block;width:100%;overflow:visible}
+.bd-chart text{fill:var(--cds-text-secondary);font-size:var(--cds-font-size-caption);font-family:var(--font-anthropic-sans)}
+.bd-chart .tick line{stroke:var(--cds-chart-grid)} .bd-chart .domain{stroke:var(--cds-chart-axis)}
+.bd-chart text.bd-era{font-size:10px;letter-spacing:.08em;text-transform:uppercase;font-weight:600}
+.bd-card{transition:box-shadow .2s}.bd-card:hover{box-shadow:0 4px 18px rgba(0,0,0,.06)}
+.bd-tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:6px;padding:6px 8px;font-size:var(--cds-font-size-caption);white-space:nowrap;z-index:2}
+.bd-tip .t{color:var(--cds-text-secondary)}
+.bd-legend{display:flex;flex-wrap:wrap;gap:var(--cds-gap-sm);margin:var(--cds-gap-sm) 0 0;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.bd-leg{appearance:none;border:0;background:none;font:inherit;color:inherit;padding:2px 4px;cursor:pointer}
+.bd-leg[aria-pressed="true"]{text-decoration:underline;color:var(--color-fg)}
+.bd-sw{display:inline-block;width:12px;height:3px;border-radius:2px;vertical-align:middle;margin-right:6px;background:var(--color-fg-muted)}
+.bd-sw.dash{background:none;border-top:2px dashed var(--cds-chart-reference);height:0}
+.bd-sw.era{height:10px;width:12px;background:var(--cds-chart-muted);opacity:.35}
+.bd-seg{display:inline-flex;border:1px solid var(--color-border-line);border-radius:999px;overflow:hidden}
+.bd-btn{appearance:none;border:0;background:none;font:inherit;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);padding:4px 12px;cursor:pointer}
+.bd-btn[aria-pressed="true"]{background:var(--color-fg);color:var(--color-bg)}
+.bd-toolbar{display:flex;align-items:center;gap:var(--cds-gap-sm);flex-wrap:wrap;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.bd-list{margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:6px;line-height:1.45}
+.bd-findings{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:var(--cds-gap-md);max-width:62em;line-height:1.5}
+.bd-table-wrap{overflow-x:auto}
+.bd-table{border-collapse:collapse;width:100%;font-size:var(--cds-font-size-body)}
+.bd-table th{text-align:left;font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);border-bottom:1px solid var(--color-border-line);padding:6px 8px}
+.bd-table td{padding:8px;border-bottom:1px solid var(--color-border-line)}
+.bd-err{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.bd-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:var(--cds-gap-md)}
+.bd-refs{margin:0;padding-left:1.8em;display:flex;flex-direction:column;gap:6px;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);line-height:1.45}
+.bd-refs a{color:inherit;word-break:break-all}.bd-refs i{color:var(--color-fg)}
+.bd-foot{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);border-top:1px solid var(--color-border-line);padding-top:var(--cds-pad-md)}
+@media print{.bd-tabs,.bd-toolbar .bd-seg{display:none}.bd-section{break-before:page}}
+</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+</head><body><div id="dash-root">
+<div class="bd-wrap" lang="en">
+  <header class="bd-hero" id="top">
+    <p class="bd-kicker">Bangladesh financial inclusion · World Bank Global Findex 2025</p>
+    <h1 class="bd-title">82% of adults in Bangladesh own a phone. Only 43% have an account.</h1>
+    <p class="bd-lead">Account ownership fell from 52.8% in 2021 to 43.3% in 2024, while South Asia rose to 77.6%. This is a web version of the Power BI report: who has an account, who is left out, and how people pay, save and borrow, compared with India, Pakistan, Nepal, Sri Lanka and regional benchmarks.</p>
+    <p class="bd-note">Survey estimates for adults age 15+. Surveys ran in 2011, 2014, 2017, 2021 and 2024, so change is measured between survey waves.</p>
+  </header>
+
+  <div class="bd-tabs" role="tablist" aria-label="Report pages">
+    <button class="bd-tab" role="tab" data-tab="overview" aria-selected="true">Overview</button>
+    <button class="bd-tab" role="tab" data-tab="mobile" aria-selected="false">Mobile money</button>
+    <button class="bd-tab" role="tab" data-tab="leftout" aria-selected="false">Who is left out</button>
+    <button class="bd-tab" role="tab" data-tab="savings" aria-selected="false">Savings and credit</button>
+    <button class="bd-tab" role="tab" data-tab="findings" aria-selected="false">Findings</button>
+  </div>
+
+  <section class="bd-section" id="overview" role="tabpanel">
+    <h2 class="bd-h2">Account ownership fell to 43.3% in 2024, 34 points below South Asia</h2>
+    <div class="bd-kpis">
+      <div class="bd-card bd-kpi"><p class="bd-kpi-label">Account ownership, 2024</p><span class="bd-kpi-value" data-v="account.t.d"></span><p class="bd-kpi-sub bd-bad"><span data-chg="account.t.d"></span> since 2021</p></div>
+      <div class="bd-card bd-kpi"><p class="bd-kpi-label">Mobile money account, 2024</p><span class="bd-kpi-value" data-v="mobileaccount.t.d"></span><p class="bd-kpi-sub bd-bad"><span data-chg="mobileaccount.t.d"></span> since 2021</p></div>
+      <div class="bd-card bd-kpi"><p class="bd-kpi-label">Made or received a digital payment</p><span class="bd-kpi-value" data-v="g20.any"></span><p class="bd-kpi-sub bd-bad"><span data-chg="g20.any"></span> since 2021</p></div>
+      <div class="bd-card bd-kpi"><p class="bd-kpi-label">Owns a mobile phone, 2024</p><span class="bd-kpi-value" data-v="con1"></span><p class="bd-kpi-sub">The device a digital account needs</p></div>
+    </div>
+    <div class="bd-charts">
+      <div class="bd-card"><p class="bd-chart-title">Account ownership since 2011 (% of adults)</p><div class="bd-chart" data-line="account.t.d"></div><div class="bd-legend" data-legend></div></div>
+      <div class="bd-card"><p class="bd-chart-title">Account ownership by country, 2024 (% of adults)</p><div class="bd-chart" data-bars="account.t.d"></div><p class="bd-note">Bangladesh is the darker bar.</p></div>
+    </div>
+  </section>
+
+  <section class="bd-section" id="mobile" role="tabpanel" hidden>
+    <h2 class="bd-h2">Mobile money: Bangladesh fell to 20.8% in 2024, as South Asia caught up</h2>
+    <div class="bd-kpis">
+      <div class="bd-card bd-kpi"><p class="bd-kpi-label">Mobile money change since 2021</p><span class="bd-kpi-value bd-bad" data-chg="mobileaccount.t.d"></span><p class="bd-kpi-sub">Percentage points</p></div>
+      <div class="bd-card bd-kpi"><p class="bd-kpi-label">Mobile money account, 2024</p><span class="bd-kpi-value" data-v="mobileaccount.t.d"></span><p class="bd-kpi-sub">Down from <span data-v="mobileaccount.t.d" data-y="2021"></span> in 2021</p></div>
+      <div class="bd-card bd-kpi"><p class="bd-kpi-label">Digital payment, 2024</p><span class="bd-kpi-value" data-v="g20.any"></span><p class="bd-kpi-sub">Made or received</p></div>
+      <div class="bd-card bd-kpi"><p class="bd-kpi-label">Digital merchant payment, 2024</p><span class="bd-kpi-value" data-v="merchant.pay"></span><p class="bd-kpi-sub bd-bad">Unchanged since 2021</p></div>
+    </div>
+    <div class="bd-charts">
+      <div class="bd-card"><p class="bd-chart-title">Mobile money accounts since 2014 (% of adults)</p><div class="bd-chart" data-line="mobileaccount.t.d"></div><div class="bd-legend" data-legend></div></div>
+      <div class="bd-card"><p class="bd-chart-title">Mobile money accounts by country, 2024 (% of adults)</p><div class="bd-chart" data-bars="mobileaccount.t.d"></div><p class="bd-note">Bangladesh led South Asia in 2017 and 2021. In 2024 India passed it.</p></div>
+    </div>
+  </section>
+
+  <section class="bd-section" id="leftout" role="tabpanel" hidden>
+    <h2 class="bd-h2">Who is left out: women in Bangladesh trail men by 20 points on accounts</h2>
+    <div class="bd-kpis">
+      <div class="bd-card bd-kpi"><p class="bd-kpi-label">Women with an account, 2024</p><span class="bd-kpi-value" data-v="account.t.d.1"></span><p class="bd-kpi-sub">Adults age 15+</p></div>
+      <div class="bd-card bd-kpi"><p class="bd-kpi-label">Men with an account, 2024</p><span class="bd-kpi-value" data-v="account.t.d.2"></span><p class="bd-kpi-sub">Adults age 15+</p></div>
+      <div class="bd-card bd-kpi"><p class="bd-kpi-label">Gender gap, accounts</p><span class="bd-kpi-value bd-bad" data-gap="gender"></span><p class="bd-kpi-sub">Men minus women</p></div>
+      <div class="bd-card bd-kpi"><p class="bd-kpi-label">Income gap, accounts</p><span class="bd-kpi-value bd-bad" data-gap="income"></span><p class="bd-kpi-sub">Richest 60% minus poorest 40%</p></div>
+    </div>
+    <div class="bd-charts">
+      <div class="bd-card"><p class="bd-chart-title">Gender gap in account ownership (percentage points)</p><div class="bd-chart" data-line="gap:gender"></div><div class="bd-legend" data-legend></div></div>
+      <div class="bd-card"><p class="bd-chart-title">Gender gap by country, 2024 (percentage points)</p><div class="bd-chart" data-bars="gap:gender"></div><p class="bd-note">Of the five countries, only Pakistan has a wider gap.</p></div>
+    </div>
+  </section>
+
+  <section class="bd-section" id="savings" role="tabpanel" hidden>
+    <h2 class="bd-h2">Savings and credit: 70% borrowed, but only 20% saved and under 2% got a phone loan</h2>
+    <div class="bd-kpis">
+      <div class="bd-card bd-kpi"><p class="bd-kpi-label">Saved any money, 2024</p><span class="bd-kpi-value" data-v="save.any.t.d"></span><p class="bd-kpi-sub bd-bad">Lowest of the five countries</p></div>
+      <div class="bd-card bd-kpi"><p class="bd-kpi-label">Borrowed any money, 2024</p><span class="bd-kpi-value" data-v="borrow.any.t.d"></span><p class="bd-kpi-sub">In the past 12 months</p></div>
+      <div class="bd-card bd-kpi"><p class="bd-kpi-label">Received a loan by phone, 2024</p><span class="bd-kpi-value" data-v="fin21"></span><p class="bd-kpi-sub bd-bad">Almost no digital credit</p></div>
+      <div class="bd-card bd-kpi"><p class="bd-kpi-label">Phone-to-account gap</p><span class="bd-kpi-value" data-gap="phone"></span><p class="bd-kpi-sub">Own a phone minus have an account</p></div>
+    </div>
+    <div class="bd-charts">
+      <div class="bd-card"><p class="bd-chart-title">Saved any money since 2014 (% of adults)</p><div class="bd-chart" data-line="save.any.t.d"></div><div class="bd-legend" data-legend></div><p class="bd-note">No World line: the data has no world figure for saving.</p></div>
+      <div class="bd-card"><p class="bd-chart-title">Saved any money by country, 2024 (% of adults)</p><div class="bd-chart" data-bars="save.any.t.d"></div></div>
+    </div>
+  </section>
+
+  <section class="bd-section" id="findings" role="tabpanel" hidden>
+    <h2 class="bd-h2">What this means for a product team</h2>
+    <ol class="bd-findings">
+      <li><b>The phone is there. The account isn't.</b> <span data-v="con1"></span> of adults own a phone but only <span data-v="account.t.d"></span> have an account: a <span data-gap="phone"></span> gap that a mobile-first product could reach.</li>
+      <li><b>Mobile money lost its lead.</b> Accounts fell from <span data-v="mobileaccount.t.d" data-y="2021"></span> to <span data-v="mobileaccount.t.d"></span>, and India has overtaken Bangladesh.</li>
+      <li><b>Women are the biggest group left out.</b> <span data-v="account.t.d.2"></span> of men but only <span data-v="account.t.d.1"></span> of women have an account, a <span data-gap="gender"></span> gap.</li>
+      <li><b>People borrow, but not digitally.</b> <span data-v="borrow.any.t.d"></span> borrowed in the past year, but only <span data-v="fin21"></span> received a loan by phone.</li>
+      <li><b>Money is the main barrier.</b> <span data-v="fin11d"></span> of adults said not having enough money was a reason they had no account. Low-cost, low-balance products matter most.</li>
+    </ol>
+    <details class="bd-note" open><summary>Sources and method</summary>
+      <p>Source: World Bank. 2025. <i>The Global Findex Database 2025</i> (2024 survey). Washington, DC: World Bank. Data via the <a href="https://data.worldbank.org/" target="_blank" rel="noopener">World Bank Indicators API</a>, source 28, licensed <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Figures are survey estimates for adults age 15+, shown as published. Gaps are in percentage points. This is a web version of the Power BI report in the <a href="https://github.com/razwanabdullah/bangladesh-financial-inclusion-powerbi" target="_blank" rel="noopener">GitHub repository</a>. No bank or employer data is used.</p>
+    </details>
+  </section>
+
+  <p class="bd-foot">Built by Razwan Abdullah with public data from the World Bank Global Findex Database 2025.</p>
+</div>
+</div>
+<script>window.FINDEX=[["BGD", 2024, "account.t.d", 43.284], ["BGD", 2021, "account.t.d", 52.8061], ["BGD", 2017, "account.t.d", 50.0469], ["BGD", 2014, "account.t.d", 30.9908], ["BGD", 2011, "account.t.d", 31.7436], ["IND", 2024, "account.t.d", 89.0248], ["IND", 2021, "account.t.d", 77.5291], ["IND", 2017, "account.t.d", 79.8753], ["IND", 2014, "account.t.d", 53.1416], ["IND", 2011, "account.t.d", 35.2318], ["LKA", 2024, "account.t.d", 81.6921], ["LKA", 2021, "account.t.d", 89.2707], ["LKA", 2017, "account.t.d", 73.6465], ["LKA", 2014, "account.t.d", 82.6914], ["LKA", 2011, "account.t.d", 68.5262], ["LMC", 2024, "account.t.d", 70.3872], ["LMC", 2021, "account.t.d", 62.1104], ["LMC", 2017, "account.t.d", 60.0091], ["LMC", 2014, "account.t.d", 43.638], ["LMC", 2011, "account.t.d", 30.454], ["NPL", 2024, "account.t.d", 59.9911], ["NPL", 2021, "account.t.d", 54.0027], ["NPL", 2017, "account.t.d", 45.3856], ["NPL", 2014, "account.t.d", 33.8014], ["NPL", 2011, "account.t.d", 25.3086], ["PAK", 2024, "account.t.d", 27.296], ["PAK", 2021, "account.t.d", 20.9806], ["PAK", 2017, "account.t.d", 21.2932], ["PAK", 2014, "account.t.d", 13.0362], ["PAK", 2011, "account.t.d", 10.3063], ["SAS", 2024, "account.t.d", 77.5683], ["SAS", 2021, "account.t.d", 67.995], ["SAS", 2017, "account.t.d", 69.4137], ["SAS", 2014, "account.t.d", 46.3215], ["SAS", 2011, "account.t.d", 32.2032], ["WLD", 2024, "account.t.d", 78.7424], ["WLD", 2021, "account.t.d", 73.8299], ["WLD", 2017, "account.t.d", 69.3221], ["WLD", 2014, "account.t.d", 61.674], ["WLD", 2011, "account.t.d", 50.6106], ["BGD", 2024, "mobileaccount.t.d", 20.7684], ["BGD", 2021, "mobileaccount.t.d", 29.0058], ["BGD", 2017, "mobileaccount.t.d", 21.246], ["BGD", 2014, "mobileaccount.t.d", 2.6917], ["IND", 2024, "mobileaccount.t.d", 23.1008], ["IND", 2021, "mobileaccount.t.d", 10.4397], ["IND", 2017, "mobileaccount.t.d", 1.9945], ["IND", 2014, "mobileaccount.t.d", 2.3522], ["LKA", 2024, "mobileaccount.t.d", 2.9962], ["LKA", 2021, "mobileaccount.t.d", 3.1264], ["LKA", 2017, "mobileaccount.t.d", 2.4208], ["LKA", 2014, "mobileaccount.t.d", 0.0766], ["LMC", 2024, "mobileaccount.t.d", 24.4394], ["LMC", 2021, "mobileaccount.t.d", 13.7601], ["LMC", 2017, "mobileaccount.t.d", 6.8292], ["LMC", 2014, "mobileaccount.t.d", 3.7094], ["NPL", 2024, "mobileaccount.t.d", 10.5834], ["NPL", 2021, "mobileaccount.t.d", 6.0919], ["NPL", 2014, "mobileaccount.t.d", 0.336], ["PAK", 2024, "mobileaccount.t.d", 18.3579], ["PAK", 2021, "mobileaccount.t.d", 8.5374], ["PAK", 2017, "mobileaccount.t.d", 6.8856], ["PAK", 2014, "mobileaccount.t.d", 5.7998], ["SAS", 2024, "mobileaccount.t.d", 21.9288], ["SAS", 2021, "mobileaccount.t.d", 11.5225], ["SAS", 2017, "mobileaccount.t.d", 4.1844], ["SAS", 2014, "mobileaccount.t.d", 2.6648], ["WLD", 2024, "mobileaccount.t.d", 15.9704], ["WLD", 2021, "mobileaccount.t.d", 10.4927], ["WLD", 2017, "mobileaccount.t.d", 4.4599], ["WLD", 2014, "mobileaccount.t.d", 2.0786], ["BGD", 2024, "con1", 82.3877], ["IND", 2024, "con1", 66.4736], ["LKA", 2024, "con1", 76.6286], ["LMC", 2024, "con1", 75.1308], ["NPL", 2024, "con1", 78.4129], ["PAK", 2024, "con1", 62.9353], ["SAS", 2024, "con1", 67.7856], ["WLD", 2024, "con1", 85.655], ["BGD", 2024, "g20.any", 33.9475], ["BGD", 2021, "g20.any", 45.2642], ["BGD", 2017, "g20.any", 34.1108], ["BGD", 2014, "g20.any", 7.6063], ["IND", 2024, "g20.any", 48.458], ["IND", 2021, "g20.any", 34.9317], ["IND", 2017, "g20.any", 28.6926], ["IND", 2014, "g20.any", 22.2408], ["LKA", 2024, "g20.any", 47.2615], ["LKA", 2021, "g20.any", 55.0612], ["LKA", 2017, "g20.any", 47.1597], ["LKA", 2014, "g20.any", 25.2414], ["LMC", 2024, "g20.any", 47.3327], ["LMC", 2021, "g20.any", 38.4252], ["LMC", 2017, "g20.any", 31.685], ["LMC", 2014, "g20.any", 23.8899], ["NPL", 2024, "g20.any", 28.0708], ["NPL", 2021, "g20.any", 28.5777], ["NPL", 2017, "g20.any", 16.3067], ["NPL", 2014, "g20.any", 9.8643], ["PAK", 2024, "g20.any", 24.6418], ["PAK", 2021, "g20.any", 17.6233], ["PAK", 2017, "g20.any", 17.6908], ["PAK", 2014, "g20.any", 9.4543], ["SAS", 2024, "g20.any", 44.1948], ["SAS", 2021, "g20.any", 33.6836], ["SAS", 2017, "g20.any", 27.7891], ["SAS", 2014, "g20.any", 19.1775], ["BGD", 2024, "merchant.pay", 2.762], ["BGD", 2021, "merchant.pay", 2.7816], ["IND", 2024, "merchant.pay", 18.3006], ["IND", 2021, "merchant.pay", 11.9046], ["LKA", 2024, "merchant.pay", 14.7825], ["LKA", 2021, "merchant.pay", 18.0857], ["LMC", 2024, "merchant.pay", 19.9332], ["LMC", 2021, "merchant.pay", 12.2953], ["NPL", 2024, "merchant.pay", 9.2866], ["NPL", 2021, "merchant.pay", 5.4149], ["PAK", 2024, "merchant.pay", 4.2671], ["PAK", 2021, "merchant.pay", 1.074], ["SAS", 2024, "merchant.pay", 15.1841], ["SAS", 2021, "merchant.pay", 9.7345], ["BGD", 2024, "save.any.t.d", 20.3889], ["BGD", 2021, "save.any.t.d", 23.3642], ["BGD", 2017, "save.any.t.d", 27.5157], ["BGD", 2014, "save.any.t.d", 23.9142], ["IND", 2024, "save.any.t.d", 38.6468], ["IND", 2021, "save.any.t.d", 23.5477], ["IND", 2017, "save.any.t.d", 33.5567], ["IND", 2014, "save.any.t.d", 38.276], ["LKA", 2024, "save.any.t.d", 36.0477], ["LKA", 2021, "save.any.t.d", 46.0447], ["LKA", 2017, "save.any.t.d", 42.9284], ["LKA", 2014, "save.any.t.d", 45.206], ["LMC", 2024, "save.any.t.d", 42.8706], ["LMC", 2021, "save.any.t.d", 33.1207], ["LMC", 2017, "save.any.t.d", 41.2185], ["LMC", 2014, "save.any.t.d", 45.2536], ["NPL", 2024, "save.any.t.d", 37.4014], ["NPL", 2021, "save.any.t.d", 34.8317], ["NPL", 2017, "save.any.t.d", 46.3059], ["NPL", 2014, "save.any.t.d", 44.6701], ["PAK", 2024, "save.any.t.d", 26.8242], ["PAK", 2021, "save.any.t.d", 13.8729], ["PAK", 2017, "save.any.t.d", 35.135], ["PAK", 2014, "save.any.t.d", 31.5579], ["SAS", 2024, "save.any.t.d", 35.6669], ["SAS", 2021, "save.any.t.d", 22.6488], ["SAS", 2017, "save.any.t.d", 33.2121], ["SAS", 2014, "save.any.t.d", 36.2869], ["BGD", 2024, "borrow.any.t.d", 70.2553], ["BGD", 2021, "borrow.any.t.d", 46.132], ["BGD", 2017, "borrow.any.t.d", 36.7884], ["BGD", 2014, "borrow.any.t.d", 48.37], ["IND", 2024, "borrow.any.t.d", 63.3357], ["IND", 2021, "borrow.any.t.d", 44.7941], ["IND", 2017, "borrow.any.t.d", 42.391], ["IND", 2014, "borrow.any.t.d", 47.7884], ["LKA", 2024, "borrow.any.t.d", 60.0381], ["LKA", 2021, "borrow.any.t.d", 41.9475], ["LKA", 2017, "borrow.any.t.d", 34.6431], ["LKA", 2014, "borrow.any.t.d", 30.708], ["LMC", 2024, "borrow.any.t.d", 62.4038], ["LMC", 2021, "borrow.any.t.d", 45.1956], ["LMC", 2017, "borrow.any.t.d", 44.611], ["LMC", 2014, "borrow.any.t.d", 49.4289], ["NPL", 2024, "borrow.any.t.d", 70.4009], ["NPL", 2021, "borrow.any.t.d", 53.9797], ["NPL", 2017, "borrow.any.t.d", 66.0715], ["NPL", 2014, "borrow.any.t.d", 59.0007], ["PAK", 2024, "borrow.any.t.d", 69.484], ["PAK", 2021, "borrow.any.t.d", 30.163], ["PAK", 2017, "borrow.any.t.d", 37.3667], ["PAK", 2014, "borrow.any.t.d", 49.7547], ["SAS", 2024, "borrow.any.t.d", 64.6989], ["SAS", 2021, "borrow.any.t.d", 43.8086], ["SAS", 2017, "borrow.any.t.d", 41.4853], ["SAS", 2014, "borrow.any.t.d", 47.8082], ["BGD", 2024, "fin21", 1.7384], ["IND", 2024, "fin21", 2.6764], ["LKA", 2024, "fin21", 1.7235], ["LMC", 2024, "fin21", 3.445], ["NPL", 2024, "fin21", 1.1237], ["PAK", 2024, "fin21", 2.536], ["SAS", 2024, "fin21", 2.5428], ["BGD", 2024, "fin11d", 54.6832], ["IND", 2024, "fin11d", 6.8205], ["LKA", 2024, "fin11d", 11.5314], ["LMC", 2024, "fin11d", 21.4446], ["NPL", 2024, "fin11d", 26.8053], ["PAK", 2024, "fin11d", 52.0805], ["SAS", 2024, "fin11d", 16.4542], ["BGD", 2024, "account.t.d.1", 33.346], ["BGD", 2021, "account.t.d.1", 43.4567], ["BGD", 2017, "account.t.d.1", 35.8363], ["BGD", 2014, "account.t.d.1", 26.4533], ["BGD", 2011, "account.t.d.1", 26.0117], ["IND", 2024, "account.t.d.1", 89.2482], ["IND", 2021, "account.t.d.1", 77.5526], ["IND", 2017, "account.t.d.1", 76.6396], ["IND", 2014, "account.t.d.1", 43.1326], ["IND", 2011, "account.t.d.1", 26.4905], ["LKA", 2024, "account.t.d.1", 80.2019], ["LKA", 2021, "account.t.d.1", 89.2775], ["LKA", 2017, "account.t.d.1", 73.4421], ["LKA", 2014, "account.t.d.1", 83.1084], ["LKA", 2011, "account.t.d.1", 67.2384], ["LMC", 2024, "account.t.d.1", 67.5857], ["LMC", 2021, "account.t.d.1", 58.9417], ["LMC", 2017, "account.t.d.1", 55.6399], ["LMC", 2014, "account.t.d.1", 37.3781], ["LMC", 2011, "account.t.d.1", 24.7172], ["NPL", 2024, "account.t.d.1", 59.7778], ["NPL", 2021, "account.t.d.1", 49.9033], ["NPL", 2017, "account.t.d.1", 41.6], ["NPL", 2014, "account.t.d.1", 31.2665], ["NPL", 2011, "account.t.d.1", 21.2196], ["PAK", 2024, "account.t.d.1", 11.9122], ["PAK", 2021, "account.t.d.1", 13.4785], ["PAK", 2017, "account.t.d.1", 7.0251], ["PAK", 2014, "account.t.d.1", 4.8437], ["PAK", 2011, "account.t.d.1", 2.9536], ["SAS", 2024, "account.t.d.1", 75.0596], ["SAS", 2021, "account.t.d.1", 65.9737], ["SAS", 2017, "account.t.d.1", 64.0019], ["SAS", 2014, "account.t.d.1", 37.3227], ["SAS", 2011, "account.t.d.1", 24.1563], ["WLD", 2024, "account.t.d.1", 76.633], ["WLD", 2021, "account.t.d.1", 71.3249], ["WLD", 2017, "account.t.d.1", 65.9154], ["WLD", 2014, "account.t.d.1", 58.1486], ["WLD", 2011, "account.t.d.1", 46.6276], ["BGD", 2024, "account.t.d.2", 53.511], ["BGD", 2021, "account.t.d.2", 62.8625], ["BGD", 2017, "account.t.d.2", 64.5862], ["BGD", 2014, "account.t.d.2", 35.3693], ["BGD", 2011, "account.t.d.2", 37.2916], ["IND", 2024, "account.t.d.2", 88.8052], ["IND", 2021, "account.t.d.2", 77.5072], ["IND", 2017, "account.t.d.2", 83.009], ["IND", 2014, "account.t.d.2", 62.7634], ["IND", 2011, "account.t.d.2", 43.7371], ["LKA", 2024, "account.t.d.2", 83.3833], ["LKA", 2021, "account.t.d.2", 89.2634], ["LKA", 2017, "account.t.d.2", 73.8886], ["LKA", 2014, "account.t.d.2", 82.2261], ["LKA", 2011, "account.t.d.2", 69.987], ["LMC", 2024, "account.t.d.2", 73.2011], ["LMC", 2021, "account.t.d.2", 65.2434], ["LMC", 2017, "account.t.d.2", 64.4052], ["LMC", 2014, "account.t.d.2", 49.859], ["LMC", 2011, "account.t.d.2", 36.1823], ["NPL", 2024, "account.t.d.2", 60.2271], ["NPL", 2021, "account.t.d.2", 58.6105], ["NPL", 2017, "account.t.d.2", 49.9813], ["NPL", 2014, "account.t.d.2", 36.7245], ["NPL", 2011, "account.t.d.2", 29.5582], ["PAK", 2024, "account.t.d.2", 42.2935], ["PAK", 2021, "account.t.d.2", 28.1764], ["PAK", 2017, "account.t.d.2", 34.6077], ["PAK", 2014, "account.t.d.2", 20.9724], ["PAK", 2011, "account.t.d.2", 17.2815], ["SAS", 2024, "account.t.d.2", 80.0505], ["SAS", 2021, "account.t.d.2", 69.9222], ["SAS", 2017, "account.t.d.2", 74.6925], ["SAS", 2014, "account.t.d.2", 55.021], ["SAS", 2011, "account.t.d.2", 40.0356], ["WLD", 2024, "account.t.d.2", 80.8552], ["WLD", 2021, "account.t.d.2", 76.2906], ["WLD", 2017, "account.t.d.2", 72.8115], ["WLD", 2014, "account.t.d.2", 65.2447], ["WLD", 2011, "account.t.d.2", 54.7064], ["BGD", 2024, "account.t.d.7", 35.5467], ["BGD", 2021, "account.t.d.7", 48.6512], ["BGD", 2017, "account.t.d.7", 40.0787], ["BGD", 2014, "account.t.d.7", 23.034], ["BGD", 2011, "account.t.d.7", 19.0638], ["IND", 2024, "account.t.d.7", 86.3167], ["IND", 2021, "account.t.d.7", 78.2528], ["IND", 2017, "account.t.d.7", 77.083], ["IND", 2014, "account.t.d.7", 43.6107], ["IND", 2011, "account.t.d.7", 26.9715], ["LKA", 2024, "account.t.d.7", 80.1862], ["LKA", 2021, "account.t.d.7", 87.079], ["LKA", 2017, "account.t.d.7", 70.5842], ["LKA", 2014, "account.t.d.7", 78.6992], ["LKA", 2011, "account.t.d.7", 59.1346], ["LMC", 2024, "account.t.d.7", 63.3943], ["LMC", 2021, "account.t.d.7", 57.8262], ["LMC", 2017, "account.t.d.7", 53.232], ["LMC", 2014, "account.t.d.7", 34.0134], ["LMC", 2011, "account.t.d.7", 21.3128], ["NPL", 2024, "account.t.d.7", 53.0095], ["NPL", 2021, "account.t.d.7", 44.553], ["NPL", 2017, "account.t.d.7", 37.9215], ["NPL", 2014, "account.t.d.7", 24.1349], ["NPL", 2011, "account.t.d.7", 14.437], ["PAK", 2024, "account.t.d.7", 13.6063], ["PAK", 2021, "account.t.d.7", 17.6114], ["PAK", 2017, "account.t.d.7", 14.2159], ["PAK", 2014, "account.t.d.7", 9.7548], ["PAK", 2011, "account.t.d.7", 4.8079], ["SAS", 2024, "account.t.d.7", 73.2503], ["SAS", 2021, "account.t.d.7", 67.6053], ["SAS", 2017, "account.t.d.7", 65.4892], ["SAS", 2014, "account.t.d.7", 37.7611], ["SAS", 2011, "account.t.d.7", 23.8002], ["WLD", 2024, "account.t.d.7", 72.3613], ["WLD", 2021, "account.t.d.7", 69.0288], ["WLD", 2017, "account.t.d.7", 61.7235], ["WLD", 2014, "account.t.d.7", 54.403], ["WLD", 2011, "account.t.d.7", 41.4108], ["BGD", 2024, "account.t.d.8", 48.1891], ["BGD", 2021, "account.t.d.8", 55.5747], ["BGD", 2017, "account.t.d.8", 56.6799], ["BGD", 2014, "account.t.d.8", 36.2922], ["BGD", 2011, "account.t.d.8", 40.181], ["IND", 2024, "account.t.d.8", 90.8312], ["IND", 2021, "account.t.d.8", 77.0477], ["IND", 2017, "account.t.d.8", 81.7354], ["IND", 2014, "account.t.d.8", 59.484], ["IND", 2011, "account.t.d.8", 40.73], ["LKA", 2024, "account.t.d.8", 82.6966], ["LKA", 2021, "account.t.d.8", 90.719], ["LKA", 2017, "account.t.d.8", 75.6792], ["LKA", 2014, "account.t.d.8", 85.3466], ["LKA", 2011, "account.t.d.8", 74.7586], ["LMC", 2024, "account.t.d.8", 75.0445], ["LMC", 2021, "account.t.d.8", 64.9583], ["LMC", 2017, "account.t.d.8", 64.5866], ["LMC", 2014, "account.t.d.8", 50.0719], ["LMC", 2011, "account.t.d.8", 36.5083], ["NPL", 2024, "account.t.d.8", 64.6403], ["NPL", 2021, "account.t.d.8", 60.2782], ["NPL", 2017, "account.t.d.8", 50.3296], ["NPL", 2014, "account.t.d.8", 40.2053], ["NPL", 2011, "account.t.d.8", 32.5395], ["PAK", 2024, "account.t.d.8", 36.4062], ["PAK", 2021, "account.t.d.8", 23.2123], ["PAK", 2017, "account.t.d.8", 25.9984], ["PAK", 2014, "account.t.d.8", 15.2103], ["PAK", 2011, "account.t.d.8", 13.9449], ["SAS", 2024, "account.t.d.8", 80.4348], ["SAS", 2021, "account.t.d.8", 68.2542], ["SAS", 2017, "account.t.d.8", 72.0268], ["SAS", 2014, "account.t.d.8", 52.0158], ["SAS", 2011, "account.t.d.8", 37.7922], ["WLD", 2024, "account.t.d.8", 82.9868], ["WLD", 2021, "account.t.d.8", 77.0235], ["WLD", 2017, "account.t.d.8", 74.547], ["WLD", 2014, "account.t.d.8", 66.6017], ["WLD", 2011, "account.t.d.8", 57.0099], ["BGD", 2024, "g20.any.1", 23.388], ["BGD", 2021, "g20.any.1", 33.5555], ["BGD", 2017, "g20.any.1", 21.2081], ["IND", 2024, "g20.any.1", 42.6669], ["IND", 2021, "g20.any.1", 27.9807], ["IND", 2017, "g20.any.1", 22.4424], ["IND", 2014, "g20.any.1", 14.1871], ["LKA", 2024, "g20.any.1", 40.9848], ["LKA", 2021, "g20.any.1", 47.5085], ["LKA", 2017, "g20.any.1", 44.2022], ["LKA", 2014, "g20.any.1", 23.5674], ["LMC", 2024, "g20.any.1", 41.8995], ["LMC", 2021, "g20.any.1", 32.5938], ["LMC", 2017, "g20.any.1", 26.4135], ["LMC", 2014, "g20.any.1", 18.7768], ["NPL", 2024, "g20.any.1", 21.7859], ["NPL", 2021, "g20.any.1", 22.9083], ["NPL", 2017, "g20.any.1", 13.1372], ["PAK", 2024, "g20.any.1", 8.7798], ["PAK", 2021, "g20.any.1", 11.3452], ["PAK", 2017, "g20.any.1", 5.3377], ["SAS", 2024, "g20.any.1", 36.8205], ["SAS", 2021, "g20.any.1", 26.4697], ["SAS", 2017, "g20.any.1", 20.4274], ["SAS", 2014, "g20.any.1", 12.0531], ["BGD", 2024, "g20.any.2", 44.8143], ["BGD", 2021, "g20.any.2", 57.8582], ["BGD", 2017, "g20.any.2", 47.312], ["IND", 2024, "g20.any.2", 54.1496], ["IND", 2021, "g20.any.2", 41.4176], ["IND", 2017, "g20.any.2", 34.7458], ["IND", 2014, "g20.any.2", 29.9831], ["LKA", 2024, "g20.any.2", 54.3847], ["LKA", 2021, "g20.any.2", 63.2113], ["LKA", 2017, "g20.any.2", 50.6633], ["LKA", 2014, "g20.any.2", 27.1089], ["LMC", 2024, "g20.any.2", 52.7901], ["LMC", 2021, "g20.any.2", 44.1907], ["LMC", 2017, "g20.any.2", 36.989], ["LMC", 2014, "g20.any.2", 28.9711], ["NPL", 2024, "g20.any.2", 35.0244], ["NPL", 2021, "g20.any.2", 34.9502], ["NPL", 2017, "g20.any.2", 20.1545], ["PAK", 2024, "g20.any.2", 40.1055], ["PAK", 2021, "g20.any.2", 23.6451], ["PAK", 2017, "g20.any.2", 29.2181], ["SAS", 2024, "g20.any.2", 51.4912], ["SAS", 2021, "g20.any.2", 40.5616], ["SAS", 2017, "g20.any.2", 34.9696], ["SAS", 2014, "g20.any.2", 26.0649]];</script>
+<script>(function(){
+const ROWS = window.FINDEX;               // [country, year, indicator, value]
+const NAMES = {BGD:'Bangladesh',IND:'India',PAK:'Pakistan',NPL:'Nepal',LKA:'Sri Lanka',SAS:'South Asia',LMC:'Lower middle income',WLD:'World'};
+const BENCH = ['BGD','SAS','LMC','WLD'];
+const COUNTRIES = ['BGD','IND','PAK','NPL','LKA'];
+const COLORS = {BGD:'#257DE0',SAS:'#6A4CE2',LMC:'#F2A600',WLD:'#EC4647'};
+const YEARS = [2011,2014,2017,2021,2024];
+const idx = new Map(ROWS.map(r=>[r[0]+'|'+r[1]+'|'+r[2], r[3]]));
+const val = (c,y,i) => idx.has(c+'|'+y+'|'+i) ? idx.get(c+'|'+y+'|'+i) : null;
+const GAPS = {gender:['account.t.d.2','account.t.d.1'], income:['account.t.d.8','account.t.d.7'], phone:['con1','account.t.d']};
+function get(c,y,key){
+  if(key.startsWith('gap:')){const [a,b]=GAPS[key.slice(4)];const x=val(c,y,a),z=val(c,y,b);return x==null||z==null?null:x-z;}
+  return val(c,y,key);
+}
+const pct = v => d3.format('.1f')(v)+'%';
+const pts = v => d3.format('.1f')(v)+' pts';
+const signed = v => (v>0?'+':'−')+d3.format('.1f')(Math.abs(v))+' pts';
+const motion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: no-preference)').matches;
+const drawn = new Set();
+
+function fillText(){
+  document.querySelectorAll('[data-v]').forEach(el=>{const y=+(el.dataset.y||2024);const v=val('BGD',y,el.dataset.v);el.textContent=v==null?'—':pct(v);});
+  document.querySelectorAll('[data-chg]').forEach(el=>{const a=val('BGD',2024,el.dataset.chg),b=val('BGD',2021,el.dataset.chg);el.textContent=a==null||b==null?'—':signed(a-b);});
+  document.querySelectorAll('[data-gap]').forEach(el=>{const v=get('BGD',2024,'gap:'+el.dataset.gap);el.textContent=v==null?'—':pts(v);});
+}
+
+function tip(box){let t=box.querySelector('.bd-tip');if(!t){t=document.createElement('div');t.className='bd-tip';t.hidden=true;box.appendChild(t);}return t;}
+function show(box,t,x,y,a,b){t.replaceChildren();const p=document.createElement('div');p.className='t';p.textContent=a;const q=document.createElement('div');q.textContent=b;t.append(p,q);t.hidden=false;const tw=t.offsetWidth;t.style.left=Math.max(0,Math.min(box.clientWidth-tw,x-tw/2))+'px';t.style.top=Math.max(0,y-t.offsetHeight-10)+'px';}
+function measure(svg,texts){let w=0;const g=svg.append('g').attr('opacity',0);texts.forEach(s=>{w=Math.max(w,g.append('text').text(s).node().getComputedTextLength());});g.remove();return w;}
+
+function line(el){
+  const key=el.dataset.line, isGap=key.startsWith('gap:'), f=isGap?pts:pct;
+  const series=BENCH.map(c=>({c,pts:YEARS.map(y=>({y,v:get(c,y,key)})).filter(p=>p.v!=null)})).filter(s=>s.pts.length);
+  el.replaceChildren();
+  const W=Math.max(280,el.clientWidth),H=270;
+  const svg=d3.select(el).append('svg').attr('viewBox',`0 0 ${W} ${H}`).attr('height',H).attr('role','img');
+  const all=series.flatMap(s=>s.pts);
+  const lo=d3.min(all,p=>p.v),hi=d3.max(all,p=>p.v),span=hi-lo||1;
+  const y=d3.scaleLinear().domain([Math.max(0,lo-span*0.15),hi+span*0.15]).nice(5);
+  const ends=series.map(s=>f(s.pts[s.pts.length-1].v));
+  const m={t:14,r:measure(svg,ends)+16,b:28,l:measure(svg,y.ticks(5).map(String))+12};
+  y.range([H-m.b,m.t]);
+  const x=d3.scaleLinear().domain(d3.extent(all,p=>p.y)).range([m.l,W-m.r]);
+  svg.append('g').selectAll('line').data(y.ticks(5)).join('line').attr('x1',m.l).attr('x2',W-m.r).attr('y1',v=>y(v)).attr('y2',v=>y(v)).style('stroke','var(--cds-chart-grid)');
+  svg.append('g').selectAll('text').data(y.ticks(5)).join('text').attr('x',m.l-8).attr('y',v=>y(v)).attr('dy','0.32em').attr('text-anchor','end').text(String);
+  const yrs=YEARS.filter(v=>v>=x.domain()[0]);
+  svg.append('g').selectAll('text').data(yrs).join('text').attr('x',v=>x(v)).attr('y',H-8).attr('text-anchor','middle').text(String);
+  svg.append('line').attr('x1',m.l).attr('x2',W-m.r).attr('y1',H-m.b).attr('y2',H-m.b).style('stroke','var(--cds-chart-axis)');
+  const ln=d3.line().x(p=>x(p.y)).y(p=>y(p.v));
+  const anim=motion&&!drawn.has(el); drawn.add(el);
+  const labels=[];
+  series.forEach(s=>{
+    const c=COLORS[s.c], g=svg.append('g').attr('data-c',s.c), main=s.c==='BGD';
+    const path=g.append('path').datum(s.pts).attr('d',ln).attr('fill','none').style('stroke',c).attr('stroke-width',main?3:2).style('opacity',main?1:0.85);
+    g.selectAll('circle').data(s.pts).join('circle').attr('cx',p=>x(p.y)).attr('cy',p=>y(p.v)).attr('r',main?4:3).style('fill',c).style('stroke','var(--color-panel)').attr('stroke-width',1.5);
+    if(anim){const L=path.node().getTotalLength();path.attr('stroke-dasharray',`${L} ${L}`).attr('stroke-dashoffset',L).transition().duration(1000).ease(d3.easeCubicOut).attr('stroke-dashoffset',0).on('end',()=>path.attr('stroke-dasharray',null));}
+    const last=s.pts[s.pts.length-1]; labels.push({g,c,y:y(last.v),x:x(last.y),t:f(last.v),main});
+  });
+  labels.sort((a,b)=>a.y-b.y); for(let i=1;i<labels.length;i++) if(labels[i].y-labels[i-1].y<15) labels[i].y=labels[i-1].y+15;
+  labels.forEach(l=>l.g.append('text').attr('x',l.x+8).attr('y',l.y).attr('dy','0.35em').style('fill',l.c).style('font-weight',l.main?'700':'600').text(l.t));
+  const t=tip(el), cross=svg.append('line').attr('y1',m.t).attr('y2',H-m.b).style('stroke','var(--color-fg-muted)').style('opacity',0.4).style('display','none');
+  svg.append('rect').attr('x',m.l).attr('y',0).attr('width',W-m.l-m.r).attr('height',H-m.b).attr('fill','transparent')
+    .on('pointermove',ev=>{const [mx]=d3.pointer(ev);const yr=yrs.reduce((a,b)=>Math.abs(x(b)-mx)<Math.abs(x(a)-mx)?b:a);cross.style('display',null).attr('x1',x(yr)).attr('x2',x(yr));
+      const txt=series.map(s=>{const p=s.pts.find(q=>q.y===yr);return p?NAMES[s.c]+': '+f(p.v):null;}).filter(Boolean).join('  ·  ');show(el,t,x(yr),m.t+20,String(yr),txt);})
+    .on('pointerleave',()=>{t.hidden=true;cross.style('display','none');});
+  const leg=el.parentElement.querySelector('[data-legend]');
+  if(leg&&!leg.childElementCount){series.forEach(s=>{const b=document.createElement('button');b.className='bd-leg';b.setAttribute('aria-pressed','false');const i=document.createElement('i');i.className='bd-sw';i.style.background=COLORS[s.c];b.append(i,document.createTextNode(NAMES[s.c]));
+    b.addEventListener('mouseenter',()=>el.querySelectorAll('[data-c]').forEach(g=>g.style.opacity=g.dataset.c===s.c?1:0.2));
+    b.addEventListener('mouseleave',()=>el.querySelectorAll('[data-c]').forEach(g=>g.style.opacity=1));leg.appendChild(b);});}
+}
+
+function bars(el){
+  const key=el.dataset.bars, f=key.startsWith('gap:')?pts:pct;
+  const data=COUNTRIES.map(c=>({c,v:get(c,2024,key)})).filter(d=>d.v!=null).sort((a,b)=>b.v-a.v);
+  el.replaceChildren();
+  const W=Math.max(280,el.clientWidth),rowH=44,H=data.length*rowH+4;
+  const svg=d3.select(el).append('svg').attr('viewBox',`0 0 ${W} ${H}`).attr('height',H).attr('role','img');
+  const lw=measure(svg,data.map(d=>NAMES[d.c])),vw=measure(svg,data.map(d=>f(d.v)))+8,x0=lw+14;
+  const x=d3.scaleLinear().domain([0,d3.max(data,d=>d.v)]).range([x0,W-vw-10]);
+  const y=d3.scaleBand().domain(data.map(d=>d.c)).range([2,H-2]).padding(0.3);
+  const anim=motion&&!drawn.has(el); drawn.add(el); const t=tip(el);
+  svg.append('g').selectAll('rect').data(data).join('rect').attr('x',x0).attr('y',d=>y(d.c)).attr('height',y.bandwidth()).attr('width',W-10-x0).attr('rx',y.bandwidth()/2).style('fill','var(--cds-chart-grid)').style('opacity',0.6);
+  const b=svg.append('g').selectAll('rect').data(data).join('rect').attr('x',x0).attr('y',d=>y(d.c)).attr('height',y.bandwidth()).attr('rx',y.bandwidth()/2)
+    .style('fill',d=>d.c==='BGD'?'#14239a':'#257DE0').style('opacity',d=>d.c==='BGD'?1:0.75).attr('width',d=>anim?0:Math.max(y.bandwidth(),x(d.v)-x0))
+    .on('pointermove',(ev,d)=>show(el,t,x(d.v),y(d.c),NAMES[d.c]+', 2024',f(d.v))).on('pointerleave',()=>{t.hidden=true;});
+  if(anim) b.transition().duration(750).delay((d,i)=>i*70).ease(d3.easeCubicOut).attr('width',d=>Math.max(y.bandwidth(),x(d.v)-x0));
+  svg.append('g').selectAll('text').data(data).join('text').attr('x',x0-12).attr('y',d=>y(d.c)+y.bandwidth()/2).attr('dy','0.35em').attr('text-anchor','end').style('fill',d=>d.c==='BGD'?'var(--color-fg)':null).style('font-weight',d=>d.c==='BGD'?'700':null).text(d=>NAMES[d.c]);
+  svg.append('g').selectAll('text').data(data).join('text').attr('x',d=>Math.max(x0+y.bandwidth(),x(d.v))+8).attr('y',d=>y(d.c)+y.bandwidth()/2).attr('dy','0.35em').style('fill','var(--color-fg)').style('font-weight','600').text(d=>f(d.v));
+}
+
+function drawVisible(){document.querySelectorAll('.bd-section:not([hidden]) [data-line]').forEach(line);document.querySelectorAll('.bd-section:not([hidden]) [data-bars]').forEach(bars);}
+
+const tabs=[...document.querySelectorAll('.bd-tab')];
+function open(id){tabs.forEach(t=>{const on=t.dataset.tab===id;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;});document.querySelectorAll('.bd-section').forEach(s=>s.hidden=s.id!==id);history.replaceState(null,'','#'+id);drawVisible();}
+tabs.forEach((t,i)=>{t.addEventListener('click',()=>open(t.dataset.tab));t.addEventListener('keydown',e=>{if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;const n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];n.focus();open(n.dataset.tab);});});
+window.addEventListener('beforeprint',()=>{document.querySelectorAll('.bd-section').forEach(s=>s.hidden=false);drawVisible();});
+let w=innerWidth;addEventListener('resize',()=>{if(Math.abs(innerWidth-w)>4){w=innerWidth;drawVisible();}});
+fillText();
+const h=location.hash.slice(1); open(tabs.some(t=>t.dataset.tab===h)?h:'overview');
+})();
+</script>
+</body></html>

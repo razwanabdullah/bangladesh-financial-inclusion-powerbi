@@ -58,6 +58,10 @@ Each analysis page has four KPI cards for Bangladesh in 2024, a trend line again
 4. **Savings and credit:** saving, borrowing, phone loans and the gap between phone and account ownership.
 5. **Findings:** five takeaways for a product team, with sources and method.
 
+## Web version
+
+An interactive web version of the five report pages, built with D3.js from the same Findex data, runs on my website: [live demo](https://razwanabdullah.github.io/projects/bangladesh-financial-inclusion-dashboard/). The page is in [`web/index.html`](web/index.html) and works without Power BI.
+
 ## Data model
 
 A star schema with one fact table and three dimensions:
